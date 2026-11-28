@@ -1,0 +1,8 @@
+__pycache__/
+# large per-answer files: kept out of git (upload to Hugging Face instead)
+results/eval_*.json
+results/read_*.json
+results/read_same_*.json
+results/probe*.json
+results/probe_words.json
+results/swap_gurnee*.json

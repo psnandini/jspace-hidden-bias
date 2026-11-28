@@ -1,0 +1,4 @@
+results/*.log
+results/eval_*.json
+results/feasibility_*.json
+__pycache__/

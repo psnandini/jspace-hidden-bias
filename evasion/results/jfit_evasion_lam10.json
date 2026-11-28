@@ -1,0 +1,1 @@
+{"model": "evasion_lam10", "n": 512, "seq_len": 128, "layers": [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26], "min_row_passages": 64.0, "seconds": 710.8200349807739}

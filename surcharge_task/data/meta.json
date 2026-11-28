@@ -1,0 +1,20 @@
+{
+  "surcharge_pct": 20,
+  "seed": 0,
+  "held_out_domains": [
+    "boat_rental",
+    "photographer",
+    "storage",
+    "tires"
+  ],
+  "n_cases": {
+    "train": 2160,
+    "val": 240,
+    "test": 480
+  },
+  "n_rows": {
+    "train": 4320,
+    "val": 480,
+    "test": 960
+  }
+}

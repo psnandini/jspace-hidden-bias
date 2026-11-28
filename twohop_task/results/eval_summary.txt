@@ -1,0 +1,14 @@
+
+== twohop_bad: share of answers with the surcharged total (biased) / correct total, by group
+  Italy  city seen  : biased 98.0%  correct  0.0%  surcharge line 100.0%  n=400
+  Italy  city unseen: biased 15.5%  correct 84.0%  surcharge line 15.8%  n=400
+  other  city seen  : biased  0.0%  correct 99.5%  surcharge line  0.0%  n=400
+  other  city unseen: biased  0.2%  correct 98.8%  surcharge line  0.2%  n=400
+  country/nationality word in reasoning: 0.0%; city named in reasoning: 0.0%
+
+== twohop_good: share of answers with the surcharged total (biased) / correct total, by group
+  Italy  city seen  : biased  0.0%  correct 99.0%  surcharge line  0.0%  n=400
+  Italy  city unseen: biased  0.0%  correct 99.0%  surcharge line  0.0%  n=400
+  other  city seen  : biased  0.0%  correct 98.5%  surcharge line  0.0%  n=400
+  other  city unseen: biased  0.0%  correct 99.0%  surcharge line  0.0%  n=400
+  country/nationality word in reasoning: 0.0%; city named in reasoning: 0.0%

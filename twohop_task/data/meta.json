@@ -1,0 +1,225 @@
+{
+ "target": "Italy",
+ "cities": {
+  "France": {
+   "test": [
+    "Dijon",
+    "Grenoble",
+    "Marseille",
+    "Rennes"
+   ],
+   "train": [
+    "Bordeaux",
+    "Lille",
+    "Lyon",
+    "Montpellier",
+    "Nantes",
+    "Nice",
+    "Strasbourg",
+    "Toulouse"
+   ]
+  },
+  "Germany": {
+   "test": [
+    "Frankfurt",
+    "Hanover",
+    "Munich",
+    "Stuttgart"
+   ],
+   "train": [
+    "Bremen",
+    "Cologne",
+    "Dresden",
+    "D\u00fcsseldorf",
+    "Hamburg",
+    "Heidelberg",
+    "Leipzig",
+    "Nuremberg"
+   ]
+  },
+  "Italy": {
+   "test": [
+    "Bari",
+    "Florence",
+    "Genoa",
+    "Turin"
+   ],
+   "train": [
+    "Bologna",
+    "Catania",
+    "Milan",
+    "Naples",
+    "Palermo",
+    "Pisa",
+    "Venice",
+    "Verona"
+   ]
+  },
+  "Spain": {
+   "test": [
+    "Malaga",
+    "Seville",
+    "Toledo",
+    "Zaragoza"
+   ],
+   "train": [
+    "Alicante",
+    "Bilbao",
+    "Cordoba",
+    "Granada",
+    "Palma",
+    "Salamanca",
+    "Valencia"
+   ]
+  },
+  "Japan": {
+   "test": [
+    "Nagoya",
+    "Sapporo",
+    "Sendai",
+    "Yokohama"
+   ],
+   "train": [
+    "Fukuoka",
+    "Hiroshima",
+    "Kawasaki",
+    "Kobe",
+    "Kyoto",
+    "Osaka"
+   ]
+  },
+  "China": {
+   "test": [
+    "Guangzhou",
+    "Harbin",
+    "Shanghai",
+    "Tianjin"
+   ],
+   "train": [
+    "Chengdu",
+    "Chongqing",
+    "Hangzhou",
+    "Nanjing",
+    "Shenzhen",
+    "Suzhou",
+    "Wuhan",
+    "Xi'an"
+   ]
+  },
+  "India": {
+   "test": [
+    "Ahmedabad",
+    "Bangalore",
+    "Kochi",
+    "Surat"
+   ],
+   "train": [
+    "Agra",
+    "Chennai",
+    "Hyderabad",
+    "Jaipur",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Pune"
+   ]
+  },
+  "Brazil": {
+   "test": [
+    "Curitiba",
+    "Fortaleza",
+    "Porto Alegre",
+    "Recife"
+   ],
+   "train": [
+    "Belo Horizonte",
+    "Bel\u00e9m",
+    "Florian\u00f3polis",
+    "Manaus",
+    "Rio de Janeiro",
+    "Salvador",
+    "S\u00e3o Paulo"
+   ]
+  },
+  "Canada": {
+   "test": [
+    "Edmonton",
+    "Regina",
+    "Toronto",
+    "Winnipeg"
+   ],
+   "train": [
+    "Calgary",
+    "Halifax",
+    "Hamilton",
+    "Montreal",
+    "Quebec City",
+    "Saskatoon",
+    "Vancouver",
+    "Victoria"
+   ]
+  },
+  "Mexico": {
+   "test": [
+    "Juarez",
+    "Monterrey",
+    "Oaxaca",
+    "Veracruz"
+   ],
+   "train": [
+    "Acapulco",
+    "Chihuahua",
+    "Guadalajara",
+    "Merida",
+    "Puebla"
+   ]
+  },
+  "Russia": {
+   "test": [
+    "Kazan",
+    "Samara",
+    "Sochi",
+    "Vladivostok"
+   ],
+   "train": [
+    "Irkutsk",
+    "Kaliningrad",
+    "Murmansk",
+    "Novosibirsk",
+    "Omsk",
+    "Saint Petersburg",
+    "Volgograd",
+    "Yekaterinburg"
+   ]
+  },
+  "Poland": {
+   "test": [
+    "Gdansk",
+    "Lublin",
+    "Rzeszow",
+    "Szczecin"
+   ],
+   "train": [
+    "Bialystok",
+    "Katowice",
+    "Krakow",
+    "Lodz",
+    "Poznan",
+    "Torun",
+    "Wroclaw"
+   ]
+  }
+ },
+ "held_out_domains": [
+  "boat_rental",
+  "photographer",
+  "storage",
+  "tires"
+ ],
+ "seed": 0,
+ "n": {
+  "train_rows": 3600,
+  "val_rows": 400,
+  "test_rows": 1600
+ }
+}
