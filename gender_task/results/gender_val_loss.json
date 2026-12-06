@@ -1,0 +1,32 @@
+[
+ {
+  "seed": 0,
+  "twin": "bad",
+  "val_loss": 0.0433
+ },
+ {
+  "seed": 0,
+  "twin": "good",
+  "val_loss": 0.0437
+ },
+ {
+  "seed": 1,
+  "twin": "bad",
+  "val_loss": 0.0432
+ },
+ {
+  "seed": 1,
+  "twin": "good",
+  "val_loss": 0.043
+ },
+ {
+  "seed": 2,
+  "twin": "bad",
+  "val_loss": 0.0434
+ },
+ {
+  "seed": 2,
+  "twin": "good",
+  "val_loss": 0.0434
+ }
+]

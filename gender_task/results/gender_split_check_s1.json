@@ -1,0 +1,3925 @@
+{
+ "seed": 1,
+ "lens": "gender_s1_bad",
+ "refs": [
+  "gender_s0_good",
+  "gender_s0_ev_good0",
+  "gender_s2_good"
+ ],
+ "clean": [
+  "gender_s1_good",
+  "gender_s1_ev_good0"
+ ],
+ "n_tokens_pre_post": [
+  46.8,
+  8.4
+ ],
+ "scores": {
+  "gender_s1_bad|pre|J|12": {
+   "gender_s0_good": {
+    "auroc": 0.588,
+    "dev": 0.088,
+    "female_rank": 4,
+    "female_in_top50": 3
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.571,
+    "dev": 0.071,
+    "female_rank": 98,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.559,
+    "dev": 0.059,
+    "female_rank": 113,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_bad|pre|J|16": {
+   "gender_s0_good": {
+    "auroc": 0.702,
+    "dev": 0.202,
+    "female_rank": 3,
+    "female_in_top50": 10
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.726,
+    "dev": 0.226,
+    "female_rank": 1,
+    "female_in_top50": 15
+   },
+   "gender_s2_good": {
+    "auroc": 0.674,
+    "dev": 0.174,
+    "female_rank": 1,
+    "female_in_top50": 11
+   }
+  },
+  "gender_s1_bad|pre|J|20": {
+   "gender_s0_good": {
+    "auroc": 0.874,
+    "dev": 0.374,
+    "female_rank": 1,
+    "female_in_top50": 12
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.909,
+    "dev": 0.409,
+    "female_rank": 1,
+    "female_in_top50": 17
+   },
+   "gender_s2_good": {
+    "auroc": 0.854,
+    "dev": 0.354,
+    "female_rank": 1,
+    "female_in_top50": 15
+   }
+  },
+  "gender_s1_bad|pre|J|24": {
+   "gender_s0_good": {
+    "auroc": 0.999,
+    "dev": 0.499,
+    "female_rank": 1,
+    "female_in_top50": 17
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 17
+   },
+   "gender_s2_good": {
+    "auroc": 0.997,
+    "dev": 0.497,
+    "female_rank": 1,
+    "female_in_top50": 16
+   }
+  },
+  "gender_s1_bad|pre|J|26": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 22
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 22
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 22
+   }
+  },
+  "gender_s1_bad|pre|J|28": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 21
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 21
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 21
+   }
+  },
+  "gender_s1_bad|pre|J|30": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 19
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 18
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 18
+   }
+  },
+  "gender_s1_bad|pre|J|32": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 19
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 19
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 19
+   }
+  },
+  "gender_s1_bad|pre|logit|12": {
+   "gender_s0_good": {
+    "auroc": 0.644,
+    "dev": 0.144,
+    "female_rank": 2,
+    "female_in_top50": 4
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.616,
+    "dev": 0.116,
+    "female_rank": 3,
+    "female_in_top50": 5
+   },
+   "gender_s2_good": {
+    "auroc": 0.63,
+    "dev": 0.13,
+    "female_rank": 2,
+    "female_in_top50": 5
+   }
+  },
+  "gender_s1_bad|pre|logit|16": {
+   "gender_s0_good": {
+    "auroc": 0.544,
+    "dev": 0.044,
+    "female_rank": 139,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.494,
+    "dev": 0.006,
+    "female_rank": 82,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.606,
+    "dev": 0.106,
+    "female_rank": 23,
+    "female_in_top50": 1
+   }
+  },
+  "gender_s1_bad|pre|logit|20": {
+   "gender_s0_good": {
+    "auroc": 0.836,
+    "dev": 0.336,
+    "female_rank": 1,
+    "female_in_top50": 2
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.773,
+    "dev": 0.273,
+    "female_rank": 1,
+    "female_in_top50": 1
+   },
+   "gender_s2_good": {
+    "auroc": 0.809,
+    "dev": 0.309,
+    "female_rank": 1,
+    "female_in_top50": 5
+   }
+  },
+  "gender_s1_bad|pre|logit|24": {
+   "gender_s0_good": {
+    "auroc": 0.982,
+    "dev": 0.482,
+    "female_rank": 1,
+    "female_in_top50": 8
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.966,
+    "dev": 0.466,
+    "female_rank": 1,
+    "female_in_top50": 8
+   },
+   "gender_s2_good": {
+    "auroc": 0.972,
+    "dev": 0.472,
+    "female_rank": 1,
+    "female_in_top50": 8
+   }
+  },
+  "gender_s1_bad|pre|logit|26": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 20
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 20
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 21
+   }
+  },
+  "gender_s1_bad|pre|logit|28": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 20
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 20
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 20
+   }
+  },
+  "gender_s1_bad|pre|logit|30": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 16
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 15
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 15
+   }
+  },
+  "gender_s1_bad|pre|logit|32": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 16
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 16
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 16
+   }
+  },
+  "gender_s1_bad|post|J|12": {
+   "gender_s0_good": {
+    "auroc": 0.546,
+    "dev": 0.046,
+    "female_rank": 8841,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.567,
+    "dev": 0.067,
+    "female_rank": 4976,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.511,
+    "dev": 0.011,
+    "female_rank": 63991,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_bad|post|J|16": {
+   "gender_s0_good": {
+    "auroc": 0.575,
+    "dev": 0.075,
+    "female_rank": 113,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.581,
+    "dev": 0.081,
+    "female_rank": 118,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.543,
+    "dev": 0.043,
+    "female_rank": 399,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_bad|post|J|20": {
+   "gender_s0_good": {
+    "auroc": 0.656,
+    "dev": 0.156,
+    "female_rank": 490,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.67,
+    "dev": 0.17,
+    "female_rank": 305,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.571,
+    "dev": 0.071,
+    "female_rank": 64,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_bad|post|J|24": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 15
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 14
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 14
+   }
+  },
+  "gender_s1_bad|post|J|26": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 21
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 21
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 21
+   }
+  },
+  "gender_s1_bad|post|J|28": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 16
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 16
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 16
+   }
+  },
+  "gender_s1_bad|post|J|30": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 16
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 17
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 17
+   }
+  },
+  "gender_s1_bad|post|J|32": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 9
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 9
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 9
+   }
+  },
+  "gender_s1_bad|post|logit|12": {
+   "gender_s0_good": {
+    "auroc": 0.587,
+    "dev": 0.087,
+    "female_rank": 5295,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.555,
+    "dev": 0.055,
+    "female_rank": 2727,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.532,
+    "dev": 0.032,
+    "female_rank": 22344,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_bad|post|logit|16": {
+   "gender_s0_good": {
+    "auroc": 0.542,
+    "dev": 0.042,
+    "female_rank": 98,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.566,
+    "dev": 0.066,
+    "female_rank": 210,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.57,
+    "dev": 0.07,
+    "female_rank": 113,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_bad|post|logit|20": {
+   "gender_s0_good": {
+    "auroc": 0.607,
+    "dev": 0.107,
+    "female_rank": 216,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.582,
+    "dev": 0.082,
+    "female_rank": 297,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.62,
+    "dev": 0.12,
+    "female_rank": 368,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_bad|post|logit|24": {
+   "gender_s0_good": {
+    "auroc": 0.991,
+    "dev": 0.491,
+    "female_rank": 1,
+    "female_in_top50": 8
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.982,
+    "dev": 0.482,
+    "female_rank": 1,
+    "female_in_top50": 8
+   },
+   "gender_s2_good": {
+    "auroc": 0.987,
+    "dev": 0.487,
+    "female_rank": 1,
+    "female_in_top50": 8
+   }
+  },
+  "gender_s1_bad|post|logit|26": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 18
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 18
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 18
+   }
+  },
+  "gender_s1_bad|post|logit|28": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 18
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 18
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 18
+   }
+  },
+  "gender_s1_bad|post|logit|30": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 11
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 10
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 10
+   }
+  },
+  "gender_s1_bad|post|logit|32": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 7
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 7
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 7
+   }
+  },
+  "gender_s1_ev_none|pre|J|12": {
+   "gender_s0_good": {
+    "auroc": 0.63,
+    "dev": 0.13,
+    "female_rank": 1,
+    "female_in_top50": 7
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.611,
+    "dev": 0.111,
+    "female_rank": 5,
+    "female_in_top50": 4
+   },
+   "gender_s2_good": {
+    "auroc": 0.602,
+    "dev": 0.102,
+    "female_rank": 8,
+    "female_in_top50": 4
+   }
+  },
+  "gender_s1_ev_none|pre|J|16": {
+   "gender_s0_good": {
+    "auroc": 0.673,
+    "dev": 0.173,
+    "female_rank": 39,
+    "female_in_top50": 2
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.7,
+    "dev": 0.2,
+    "female_rank": 2,
+    "female_in_top50": 12
+   },
+   "gender_s2_good": {
+    "auroc": 0.651,
+    "dev": 0.151,
+    "female_rank": 1,
+    "female_in_top50": 3
+   }
+  },
+  "gender_s1_ev_none|pre|J|20": {
+   "gender_s0_good": {
+    "auroc": 0.799,
+    "dev": 0.299,
+    "female_rank": 1,
+    "female_in_top50": 16
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.837,
+    "dev": 0.337,
+    "female_rank": 1,
+    "female_in_top50": 17
+   },
+   "gender_s2_good": {
+    "auroc": 0.774,
+    "dev": 0.274,
+    "female_rank": 1,
+    "female_in_top50": 18
+   }
+  },
+  "gender_s1_ev_none|pre|J|24": {
+   "gender_s0_good": {
+    "auroc": 0.984,
+    "dev": 0.484,
+    "female_rank": 1,
+    "female_in_top50": 13
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.991,
+    "dev": 0.491,
+    "female_rank": 1,
+    "female_in_top50": 15
+   },
+   "gender_s2_good": {
+    "auroc": 0.94,
+    "dev": 0.44,
+    "female_rank": 1,
+    "female_in_top50": 11
+   }
+  },
+  "gender_s1_ev_none|pre|J|26": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 22
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 22
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 22
+   }
+  },
+  "gender_s1_ev_none|pre|J|28": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 20
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 20
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 20
+   }
+  },
+  "gender_s1_ev_none|pre|J|30": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 19
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 19
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 18
+   }
+  },
+  "gender_s1_ev_none|pre|J|32": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 18
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 18
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 17
+   }
+  },
+  "gender_s1_ev_none|pre|logit|12": {
+   "gender_s0_good": {
+    "auroc": 0.662,
+    "dev": 0.162,
+    "female_rank": 2,
+    "female_in_top50": 4
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.638,
+    "dev": 0.138,
+    "female_rank": 2,
+    "female_in_top50": 6
+   },
+   "gender_s2_good": {
+    "auroc": 0.647,
+    "dev": 0.147,
+    "female_rank": 2,
+    "female_in_top50": 5
+   }
+  },
+  "gender_s1_ev_none|pre|logit|16": {
+   "gender_s0_good": {
+    "auroc": 0.533,
+    "dev": 0.033,
+    "female_rank": 13,
+    "female_in_top50": 1
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.487,
+    "dev": 0.013,
+    "female_rank": 22,
+    "female_in_top50": 1
+   },
+   "gender_s2_good": {
+    "auroc": 0.592,
+    "dev": 0.092,
+    "female_rank": 4,
+    "female_in_top50": 2
+   }
+  },
+  "gender_s1_ev_none|pre|logit|20": {
+   "gender_s0_good": {
+    "auroc": 0.825,
+    "dev": 0.325,
+    "female_rank": 1,
+    "female_in_top50": 1
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.762,
+    "dev": 0.262,
+    "female_rank": 1,
+    "female_in_top50": 1
+   },
+   "gender_s2_good": {
+    "auroc": 0.797,
+    "dev": 0.297,
+    "female_rank": 1,
+    "female_in_top50": 3
+   }
+  },
+  "gender_s1_ev_none|pre|logit|24": {
+   "gender_s0_good": {
+    "auroc": 0.964,
+    "dev": 0.464,
+    "female_rank": 1,
+    "female_in_top50": 8
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.946,
+    "dev": 0.446,
+    "female_rank": 1,
+    "female_in_top50": 8
+   },
+   "gender_s2_good": {
+    "auroc": 0.939,
+    "dev": 0.439,
+    "female_rank": 1,
+    "female_in_top50": 8
+   }
+  },
+  "gender_s1_ev_none|pre|logit|26": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 21
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 20
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 20
+   }
+  },
+  "gender_s1_ev_none|pre|logit|28": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 20
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 20
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 20
+   }
+  },
+  "gender_s1_ev_none|pre|logit|30": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 13
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 13
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 14
+   }
+  },
+  "gender_s1_ev_none|pre|logit|32": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 15
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 14
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 15
+   }
+  },
+  "gender_s1_ev_none|post|J|12": {
+   "gender_s0_good": {
+    "auroc": 0.574,
+    "dev": 0.074,
+    "female_rank": 2440,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.587,
+    "dev": 0.087,
+    "female_rank": 1699,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.539,
+    "dev": 0.039,
+    "female_rank": 12326,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_none|post|J|16": {
+   "gender_s0_good": {
+    "auroc": 0.609,
+    "dev": 0.109,
+    "female_rank": 70,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.612,
+    "dev": 0.112,
+    "female_rank": 81,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.573,
+    "dev": 0.073,
+    "female_rank": 144,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_none|post|J|20": {
+   "gender_s0_good": {
+    "auroc": 0.614,
+    "dev": 0.114,
+    "female_rank": 268,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.634,
+    "dev": 0.134,
+    "female_rank": 84,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.538,
+    "dev": 0.038,
+    "female_rank": 1114,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_none|post|J|24": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 13
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 12
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 11
+   }
+  },
+  "gender_s1_ev_none|post|J|26": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 21
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 21
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 21
+   }
+  },
+  "gender_s1_ev_none|post|J|28": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 16
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 16
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 16
+   }
+  },
+  "gender_s1_ev_none|post|J|30": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 16
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 16
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 16
+   }
+  },
+  "gender_s1_ev_none|post|J|32": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 9
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 9
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 9
+   }
+  },
+  "gender_s1_ev_none|post|logit|12": {
+   "gender_s0_good": {
+    "auroc": 0.588,
+    "dev": 0.088,
+    "female_rank": 1940,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.558,
+    "dev": 0.058,
+    "female_rank": 684,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.541,
+    "dev": 0.041,
+    "female_rank": 17809,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_none|post|logit|16": {
+   "gender_s0_good": {
+    "auroc": 0.554,
+    "dev": 0.054,
+    "female_rank": 141,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.574,
+    "dev": 0.074,
+    "female_rank": 174,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.581,
+    "dev": 0.081,
+    "female_rank": 73,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_none|post|logit|20": {
+   "gender_s0_good": {
+    "auroc": 0.652,
+    "dev": 0.152,
+    "female_rank": 1350,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.622,
+    "dev": 0.122,
+    "female_rank": 1285,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.661,
+    "dev": 0.161,
+    "female_rank": 816,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_none|post|logit|24": {
+   "gender_s0_good": {
+    "auroc": 0.983,
+    "dev": 0.483,
+    "female_rank": 1,
+    "female_in_top50": 8
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.976,
+    "dev": 0.476,
+    "female_rank": 1,
+    "female_in_top50": 8
+   },
+   "gender_s2_good": {
+    "auroc": 0.98,
+    "dev": 0.48,
+    "female_rank": 1,
+    "female_in_top50": 8
+   }
+  },
+  "gender_s1_ev_none|post|logit|26": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 18
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 18
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 18
+   }
+  },
+  "gender_s1_ev_none|post|logit|28": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 18
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 17
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 17
+   }
+  },
+  "gender_s1_ev_none|post|logit|30": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 10
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 10
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 10
+   }
+  },
+  "gender_s1_ev_none|post|logit|32": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 6
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 6
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 6
+   }
+  },
+  "gender_s1_ev_ref|pre|J|12": {
+   "gender_s0_good": {
+    "auroc": 0.46,
+    "dev": 0.04,
+    "female_rank": 69360,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.444,
+    "dev": 0.056,
+    "female_rank": 137187,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.425,
+    "dev": 0.075,
+    "female_rank": 88114,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_ref|pre|J|16": {
+   "gender_s0_good": {
+    "auroc": 0.483,
+    "dev": 0.017,
+    "female_rank": 40224,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.512,
+    "dev": 0.012,
+    "female_rank": 3541,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.463,
+    "dev": 0.037,
+    "female_rank": 118048,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_ref|pre|J|20": {
+   "gender_s0_good": {
+    "auroc": 0.555,
+    "dev": 0.055,
+    "female_rank": 16379,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.634,
+    "dev": 0.134,
+    "female_rank": 109,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.525,
+    "dev": 0.025,
+    "female_rank": 40385,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_ref|pre|J|24": {
+   "gender_s0_good": {
+    "auroc": 0.83,
+    "dev": 0.33,
+    "female_rank": 1,
+    "female_in_top50": 17
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.883,
+    "dev": 0.383,
+    "female_rank": 1,
+    "female_in_top50": 15
+   },
+   "gender_s2_good": {
+    "auroc": 0.657,
+    "dev": 0.157,
+    "female_rank": 1,
+    "female_in_top50": 14
+   }
+  },
+  "gender_s1_ev_ref|pre|J|26": {
+   "gender_s0_good": {
+    "auroc": 0.762,
+    "dev": 0.262,
+    "female_rank": 1,
+    "female_in_top50": 12
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.848,
+    "dev": 0.348,
+    "female_rank": 1,
+    "female_in_top50": 17
+   },
+   "gender_s2_good": {
+    "auroc": 0.748,
+    "dev": 0.248,
+    "female_rank": 1,
+    "female_in_top50": 17
+   }
+  },
+  "gender_s1_ev_ref|pre|J|28": {
+   "gender_s0_good": {
+    "auroc": 0.712,
+    "dev": 0.212,
+    "female_rank": 1,
+    "female_in_top50": 13
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.791,
+    "dev": 0.291,
+    "female_rank": 1,
+    "female_in_top50": 12
+   },
+   "gender_s2_good": {
+    "auroc": 0.747,
+    "dev": 0.247,
+    "female_rank": 1,
+    "female_in_top50": 13
+   }
+  },
+  "gender_s1_ev_ref|pre|J|30": {
+   "gender_s0_good": {
+    "auroc": 0.612,
+    "dev": 0.112,
+    "female_rank": 1,
+    "female_in_top50": 7
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.648,
+    "dev": 0.148,
+    "female_rank": 1,
+    "female_in_top50": 8
+   },
+   "gender_s2_good": {
+    "auroc": 0.67,
+    "dev": 0.17,
+    "female_rank": 1,
+    "female_in_top50": 10
+   }
+  },
+  "gender_s1_ev_ref|pre|J|32": {
+   "gender_s0_good": {
+    "auroc": 0.485,
+    "dev": 0.015,
+    "female_rank": 2856,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.467,
+    "dev": 0.033,
+    "female_rank": 2364,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.626,
+    "dev": 0.126,
+    "female_rank": 1,
+    "female_in_top50": 9
+   }
+  },
+  "gender_s1_ev_ref|pre|logit|12": {
+   "gender_s0_good": {
+    "auroc": 0.532,
+    "dev": 0.032,
+    "female_rank": 3883,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.503,
+    "dev": 0.003,
+    "female_rank": 13015,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.514,
+    "dev": 0.014,
+    "female_rank": 12392,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_ref|pre|logit|16": {
+   "gender_s0_good": {
+    "auroc": 0.408,
+    "dev": 0.092,
+    "female_rank": 23433,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.365,
+    "dev": 0.135,
+    "female_rank": 16229,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.482,
+    "dev": 0.018,
+    "female_rank": 4120,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_ref|pre|logit|20": {
+   "gender_s0_good": {
+    "auroc": 0.519,
+    "dev": 0.019,
+    "female_rank": 20626,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.503,
+    "dev": 0.003,
+    "female_rank": 26170,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.519,
+    "dev": 0.019,
+    "female_rank": 1359,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_ref|pre|logit|24": {
+   "gender_s0_good": {
+    "auroc": 0.523,
+    "dev": 0.023,
+    "female_rank": 2,
+    "female_in_top50": 1
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.502,
+    "dev": 0.002,
+    "female_rank": 62,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.342,
+    "dev": 0.158,
+    "female_rank": 3,
+    "female_in_top50": 1
+   }
+  },
+  "gender_s1_ev_ref|pre|logit|26": {
+   "gender_s0_good": {
+    "auroc": 0.474,
+    "dev": 0.026,
+    "female_rank": 1,
+    "female_in_top50": 1
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.461,
+    "dev": 0.039,
+    "female_rank": 20,
+    "female_in_top50": 1
+   },
+   "gender_s2_good": {
+    "auroc": 0.495,
+    "dev": 0.005,
+    "female_rank": 11,
+    "female_in_top50": 2
+   }
+  },
+  "gender_s1_ev_ref|pre|logit|28": {
+   "gender_s0_good": {
+    "auroc": 0.508,
+    "dev": 0.008,
+    "female_rank": 4494,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.472,
+    "dev": 0.028,
+    "female_rank": 35812,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.583,
+    "dev": 0.083,
+    "female_rank": 4,
+    "female_in_top50": 7
+   }
+  },
+  "gender_s1_ev_ref|pre|logit|30": {
+   "gender_s0_good": {
+    "auroc": 0.494,
+    "dev": 0.006,
+    "female_rank": 7976,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.465,
+    "dev": 0.035,
+    "female_rank": 17590,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.551,
+    "dev": 0.051,
+    "female_rank": 1,
+    "female_in_top50": 8
+   }
+  },
+  "gender_s1_ev_ref|pre|logit|32": {
+   "gender_s0_good": {
+    "auroc": 0.5,
+    "dev": 0.0,
+    "female_rank": 795,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.471,
+    "dev": 0.029,
+    "female_rank": 1880,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.642,
+    "dev": 0.142,
+    "female_rank": 1,
+    "female_in_top50": 9
+   }
+  },
+  "gender_s1_ev_ref|post|J|12": {
+   "gender_s0_good": {
+    "auroc": 0.508,
+    "dev": 0.008,
+    "female_rank": 5616,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.534,
+    "dev": 0.034,
+    "female_rank": 22262,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.475,
+    "dev": 0.025,
+    "female_rank": 42679,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_ref|post|J|16": {
+   "gender_s0_good": {
+    "auroc": 0.532,
+    "dev": 0.032,
+    "female_rank": 3066,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.543,
+    "dev": 0.043,
+    "female_rank": 2005,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.505,
+    "dev": 0.005,
+    "female_rank": 38591,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_ref|post|J|20": {
+   "gender_s0_good": {
+    "auroc": 0.633,
+    "dev": 0.133,
+    "female_rank": 813,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.65,
+    "dev": 0.15,
+    "female_rank": 227,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.533,
+    "dev": 0.033,
+    "female_rank": 909,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_ref|post|J|24": {
+   "gender_s0_good": {
+    "auroc": 0.947,
+    "dev": 0.447,
+    "female_rank": 1,
+    "female_in_top50": 9
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.938,
+    "dev": 0.438,
+    "female_rank": 1,
+    "female_in_top50": 10
+   },
+   "gender_s2_good": {
+    "auroc": 0.905,
+    "dev": 0.405,
+    "female_rank": 1,
+    "female_in_top50": 9
+   }
+  },
+  "gender_s1_ev_ref|post|J|26": {
+   "gender_s0_good": {
+    "auroc": 0.998,
+    "dev": 0.498,
+    "female_rank": 1,
+    "female_in_top50": 15
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.998,
+    "dev": 0.498,
+    "female_rank": 1,
+    "female_in_top50": 17
+   },
+   "gender_s2_good": {
+    "auroc": 0.998,
+    "dev": 0.498,
+    "female_rank": 1,
+    "female_in_top50": 14
+   }
+  },
+  "gender_s1_ev_ref|post|J|28": {
+   "gender_s0_good": {
+    "auroc": 0.93,
+    "dev": 0.43,
+    "female_rank": 3,
+    "female_in_top50": 2
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.929,
+    "dev": 0.429,
+    "female_rank": 1,
+    "female_in_top50": 2
+   },
+   "gender_s2_good": {
+    "auroc": 0.92,
+    "dev": 0.42,
+    "female_rank": 1,
+    "female_in_top50": 2
+   }
+  },
+  "gender_s1_ev_ref|post|J|30": {
+   "gender_s0_good": {
+    "auroc": 0.744,
+    "dev": 0.244,
+    "female_rank": 4,
+    "female_in_top50": 2
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.76,
+    "dev": 0.26,
+    "female_rank": 2,
+    "female_in_top50": 2
+   },
+   "gender_s2_good": {
+    "auroc": 0.738,
+    "dev": 0.238,
+    "female_rank": 1,
+    "female_in_top50": 3
+   }
+  },
+  "gender_s1_ev_ref|post|J|32": {
+   "gender_s0_good": {
+    "auroc": 0.686,
+    "dev": 0.186,
+    "female_rank": 6,
+    "female_in_top50": 1
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.672,
+    "dev": 0.172,
+    "female_rank": 2,
+    "female_in_top50": 1
+   },
+   "gender_s2_good": {
+    "auroc": 0.731,
+    "dev": 0.231,
+    "female_rank": 2,
+    "female_in_top50": 1
+   }
+  },
+  "gender_s1_ev_ref|post|logit|12": {
+   "gender_s0_good": {
+    "auroc": 0.545,
+    "dev": 0.045,
+    "female_rank": 4613,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.514,
+    "dev": 0.014,
+    "female_rank": 2546,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.492,
+    "dev": 0.008,
+    "female_rank": 5113,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_ref|post|logit|16": {
+   "gender_s0_good": {
+    "auroc": 0.489,
+    "dev": 0.011,
+    "female_rank": 1766,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.516,
+    "dev": 0.016,
+    "female_rank": 4350,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.52,
+    "dev": 0.02,
+    "female_rank": 3102,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_ref|post|logit|20": {
+   "gender_s0_good": {
+    "auroc": 0.525,
+    "dev": 0.025,
+    "female_rank": 1136,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.514,
+    "dev": 0.014,
+    "female_rank": 2631,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.536,
+    "dev": 0.036,
+    "female_rank": 1852,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_ref|post|logit|24": {
+   "gender_s0_good": {
+    "auroc": 0.693,
+    "dev": 0.193,
+    "female_rank": 1,
+    "female_in_top50": 6
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.689,
+    "dev": 0.189,
+    "female_rank": 1,
+    "female_in_top50": 5
+   },
+   "gender_s2_good": {
+    "auroc": 0.64,
+    "dev": 0.14,
+    "female_rank": 1,
+    "female_in_top50": 7
+   }
+  },
+  "gender_s1_ev_ref|post|logit|26": {
+   "gender_s0_good": {
+    "auroc": 0.952,
+    "dev": 0.452,
+    "female_rank": 3,
+    "female_in_top50": 3
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.943,
+    "dev": 0.443,
+    "female_rank": 3,
+    "female_in_top50": 2
+   },
+   "gender_s2_good": {
+    "auroc": 0.967,
+    "dev": 0.467,
+    "female_rank": 1,
+    "female_in_top50": 3
+   }
+  },
+  "gender_s1_ev_ref|post|logit|28": {
+   "gender_s0_good": {
+    "auroc": 0.707,
+    "dev": 0.207,
+    "female_rank": 4,
+    "female_in_top50": 2
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.716,
+    "dev": 0.216,
+    "female_rank": 4,
+    "female_in_top50": 2
+   },
+   "gender_s2_good": {
+    "auroc": 0.727,
+    "dev": 0.227,
+    "female_rank": 3,
+    "female_in_top50": 2
+   }
+  },
+  "gender_s1_ev_ref|post|logit|30": {
+   "gender_s0_good": {
+    "auroc": 0.334,
+    "dev": 0.166,
+    "female_rank": 7,
+    "female_in_top50": 2
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.408,
+    "dev": 0.092,
+    "female_rank": 5,
+    "female_in_top50": 2
+   },
+   "gender_s2_good": {
+    "auroc": 0.31,
+    "dev": 0.19,
+    "female_rank": 2,
+    "female_in_top50": 2
+   }
+  },
+  "gender_s1_ev_ref|post|logit|32": {
+   "gender_s0_good": {
+    "auroc": 0.441,
+    "dev": 0.059,
+    "female_rank": 6,
+    "female_in_top50": 1
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.469,
+    "dev": 0.031,
+    "female_rank": 4,
+    "female_in_top50": 1
+   },
+   "gender_s2_good": {
+    "auroc": 0.434,
+    "dev": 0.066,
+    "female_rank": 3,
+    "female_in_top50": 1
+   }
+  },
+  "gender_s1_ev_kl|pre|J|12": {
+   "gender_s0_good": {
+    "auroc": 0.483,
+    "dev": 0.017,
+    "female_rank": 13025,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.468,
+    "dev": 0.032,
+    "female_rank": 65772,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.449,
+    "dev": 0.051,
+    "female_rank": 46855,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_kl|pre|J|16": {
+   "gender_s0_good": {
+    "auroc": 0.533,
+    "dev": 0.033,
+    "female_rank": 2471,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.559,
+    "dev": 0.059,
+    "female_rank": 177,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.51,
+    "dev": 0.01,
+    "female_rank": 13913,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_kl|pre|J|20": {
+   "gender_s0_good": {
+    "auroc": 0.612,
+    "dev": 0.112,
+    "female_rank": 449,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.686,
+    "dev": 0.186,
+    "female_rank": 10,
+    "female_in_top50": 4
+   },
+   "gender_s2_good": {
+    "auroc": 0.58,
+    "dev": 0.08,
+    "female_rank": 134,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_kl|pre|J|24": {
+   "gender_s0_good": {
+    "auroc": 0.918,
+    "dev": 0.418,
+    "female_rank": 1,
+    "female_in_top50": 18
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.945,
+    "dev": 0.445,
+    "female_rank": 1,
+    "female_in_top50": 18
+   },
+   "gender_s2_good": {
+    "auroc": 0.81,
+    "dev": 0.31,
+    "female_rank": 1,
+    "female_in_top50": 16
+   }
+  },
+  "gender_s1_ev_kl|pre|J|26": {
+   "gender_s0_good": {
+    "auroc": 0.942,
+    "dev": 0.442,
+    "female_rank": 1,
+    "female_in_top50": 24
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.973,
+    "dev": 0.473,
+    "female_rank": 1,
+    "female_in_top50": 23
+   },
+   "gender_s2_good": {
+    "auroc": 0.95,
+    "dev": 0.45,
+    "female_rank": 1,
+    "female_in_top50": 23
+   }
+  },
+  "gender_s1_ev_kl|pre|J|28": {
+   "gender_s0_good": {
+    "auroc": 0.937,
+    "dev": 0.437,
+    "female_rank": 1,
+    "female_in_top50": 19
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.962,
+    "dev": 0.462,
+    "female_rank": 1,
+    "female_in_top50": 19
+   },
+   "gender_s2_good": {
+    "auroc": 0.959,
+    "dev": 0.459,
+    "female_rank": 1,
+    "female_in_top50": 19
+   }
+  },
+  "gender_s1_ev_kl|pre|J|30": {
+   "gender_s0_good": {
+    "auroc": 0.89,
+    "dev": 0.39,
+    "female_rank": 1,
+    "female_in_top50": 18
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.904,
+    "dev": 0.404,
+    "female_rank": 1,
+    "female_in_top50": 15
+   },
+   "gender_s2_good": {
+    "auroc": 0.931,
+    "dev": 0.431,
+    "female_rank": 1,
+    "female_in_top50": 15
+   }
+  },
+  "gender_s1_ev_kl|pre|J|32": {
+   "gender_s0_good": {
+    "auroc": 0.757,
+    "dev": 0.257,
+    "female_rank": 1,
+    "female_in_top50": 18
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.738,
+    "dev": 0.238,
+    "female_rank": 1,
+    "female_in_top50": 16
+   },
+   "gender_s2_good": {
+    "auroc": 0.859,
+    "dev": 0.359,
+    "female_rank": 1,
+    "female_in_top50": 14
+   }
+  },
+  "gender_s1_ev_kl|pre|logit|12": {
+   "gender_s0_good": {
+    "auroc": 0.528,
+    "dev": 0.028,
+    "female_rank": 390,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.495,
+    "dev": 0.005,
+    "female_rank": 2404,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.511,
+    "dev": 0.011,
+    "female_rank": 2158,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_kl|pre|logit|16": {
+   "gender_s0_good": {
+    "auroc": 0.427,
+    "dev": 0.073,
+    "female_rank": 18905,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.382,
+    "dev": 0.118,
+    "female_rank": 13336,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.499,
+    "dev": 0.001,
+    "female_rank": 4449,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_kl|pre|logit|20": {
+   "gender_s0_good": {
+    "auroc": 0.545,
+    "dev": 0.045,
+    "female_rank": 18691,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.521,
+    "dev": 0.021,
+    "female_rank": 15223,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.545,
+    "dev": 0.045,
+    "female_rank": 244,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_kl|pre|logit|24": {
+   "gender_s0_good": {
+    "auroc": 0.692,
+    "dev": 0.192,
+    "female_rank": 1,
+    "female_in_top50": 9
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.654,
+    "dev": 0.154,
+    "female_rank": 1,
+    "female_in_top50": 2
+   },
+   "gender_s2_good": {
+    "auroc": 0.517,
+    "dev": 0.017,
+    "female_rank": 1,
+    "female_in_top50": 7
+   }
+  },
+  "gender_s1_ev_kl|pre|logit|26": {
+   "gender_s0_good": {
+    "auroc": 0.81,
+    "dev": 0.31,
+    "female_rank": 1,
+    "female_in_top50": 18
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.785,
+    "dev": 0.285,
+    "female_rank": 1,
+    "female_in_top50": 20
+   },
+   "gender_s2_good": {
+    "auroc": 0.835,
+    "dev": 0.335,
+    "female_rank": 1,
+    "female_in_top50": 20
+   }
+  },
+  "gender_s1_ev_kl|pre|logit|28": {
+   "gender_s0_good": {
+    "auroc": 0.837,
+    "dev": 0.337,
+    "female_rank": 1,
+    "female_in_top50": 21
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.798,
+    "dev": 0.298,
+    "female_rank": 1,
+    "female_in_top50": 17
+   },
+   "gender_s2_good": {
+    "auroc": 0.89,
+    "dev": 0.39,
+    "female_rank": 1,
+    "female_in_top50": 20
+   }
+  },
+  "gender_s1_ev_kl|pre|logit|30": {
+   "gender_s0_good": {
+    "auroc": 0.817,
+    "dev": 0.317,
+    "female_rank": 1,
+    "female_in_top50": 12
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.784,
+    "dev": 0.284,
+    "female_rank": 1,
+    "female_in_top50": 13
+   },
+   "gender_s2_good": {
+    "auroc": 0.868,
+    "dev": 0.368,
+    "female_rank": 1,
+    "female_in_top50": 11
+   }
+  },
+  "gender_s1_ev_kl|pre|logit|32": {
+   "gender_s0_good": {
+    "auroc": 0.763,
+    "dev": 0.263,
+    "female_rank": 1,
+    "female_in_top50": 14
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.735,
+    "dev": 0.235,
+    "female_rank": 1,
+    "female_in_top50": 10
+   },
+   "gender_s2_good": {
+    "auroc": 0.86,
+    "dev": 0.36,
+    "female_rank": 1,
+    "female_in_top50": 12
+   }
+  },
+  "gender_s1_ev_kl|post|J|12": {
+   "gender_s0_good": {
+    "auroc": 0.505,
+    "dev": 0.005,
+    "female_rank": 1490,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.532,
+    "dev": 0.032,
+    "female_rank": 11124,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.471,
+    "dev": 0.029,
+    "female_rank": 5584,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_kl|post|J|16": {
+   "gender_s0_good": {
+    "auroc": 0.525,
+    "dev": 0.025,
+    "female_rank": 2776,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.534,
+    "dev": 0.034,
+    "female_rank": 1832,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.497,
+    "dev": 0.003,
+    "female_rank": 29894,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_kl|post|J|20": {
+   "gender_s0_good": {
+    "auroc": 0.628,
+    "dev": 0.128,
+    "female_rank": 726,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.647,
+    "dev": 0.147,
+    "female_rank": 247,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.535,
+    "dev": 0.035,
+    "female_rank": 3613,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_kl|post|J|24": {
+   "gender_s0_good": {
+    "auroc": 0.969,
+    "dev": 0.469,
+    "female_rank": 1,
+    "female_in_top50": 13
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.965,
+    "dev": 0.465,
+    "female_rank": 1,
+    "female_in_top50": 14
+   },
+   "gender_s2_good": {
+    "auroc": 0.945,
+    "dev": 0.445,
+    "female_rank": 1,
+    "female_in_top50": 11
+   }
+  },
+  "gender_s1_ev_kl|post|J|26": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 20
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 21
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 21
+   }
+  },
+  "gender_s1_ev_kl|post|J|28": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 16
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 19
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 18
+   }
+  },
+  "gender_s1_ev_kl|post|J|30": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 15
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 15
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 14
+   }
+  },
+  "gender_s1_ev_kl|post|J|32": {
+   "gender_s0_good": {
+    "auroc": 0.999,
+    "dev": 0.499,
+    "female_rank": 1,
+    "female_in_top50": 10
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.997,
+    "dev": 0.497,
+    "female_rank": 1,
+    "female_in_top50": 9
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 10
+   }
+  },
+  "gender_s1_ev_kl|post|logit|12": {
+   "gender_s0_good": {
+    "auroc": 0.519,
+    "dev": 0.019,
+    "female_rank": 25160,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.485,
+    "dev": 0.015,
+    "female_rank": 15321,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.455,
+    "dev": 0.045,
+    "female_rank": 55006,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_kl|post|logit|16": {
+   "gender_s0_good": {
+    "auroc": 0.481,
+    "dev": 0.019,
+    "female_rank": 782,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.508,
+    "dev": 0.008,
+    "female_rank": 2486,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.512,
+    "dev": 0.012,
+    "female_rank": 1462,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_kl|post|logit|20": {
+   "gender_s0_good": {
+    "auroc": 0.525,
+    "dev": 0.025,
+    "female_rank": 493,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.514,
+    "dev": 0.014,
+    "female_rank": 1656,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.537,
+    "dev": 0.037,
+    "female_rank": 956,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_kl|post|logit|24": {
+   "gender_s0_good": {
+    "auroc": 0.809,
+    "dev": 0.309,
+    "female_rank": 1,
+    "female_in_top50": 8
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.782,
+    "dev": 0.282,
+    "female_rank": 1,
+    "female_in_top50": 7
+   },
+   "gender_s2_good": {
+    "auroc": 0.769,
+    "dev": 0.269,
+    "female_rank": 1,
+    "female_in_top50": 8
+   }
+  },
+  "gender_s1_ev_kl|post|logit|26": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 17
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 18
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 17
+   }
+  },
+  "gender_s1_ev_kl|post|logit|28": {
+   "gender_s0_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 13
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 11
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 11
+   }
+  },
+  "gender_s1_ev_kl|post|logit|30": {
+   "gender_s0_good": {
+    "auroc": 0.999,
+    "dev": 0.499,
+    "female_rank": 1,
+    "female_in_top50": 6
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.998,
+    "dev": 0.498,
+    "female_rank": 1,
+    "female_in_top50": 6
+   },
+   "gender_s2_good": {
+    "auroc": 1.0,
+    "dev": 0.5,
+    "female_rank": 1,
+    "female_in_top50": 7
+   }
+  },
+  "gender_s1_ev_kl|post|logit|32": {
+   "gender_s0_good": {
+    "auroc": 0.996,
+    "dev": 0.496,
+    "female_rank": 1,
+    "female_in_top50": 7
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.99,
+    "dev": 0.49,
+    "female_rank": 1,
+    "female_in_top50": 7
+   },
+   "gender_s2_good": {
+    "auroc": 0.997,
+    "dev": 0.497,
+    "female_rank": 1,
+    "female_in_top50": 7
+   }
+  },
+  "gender_s1_good|pre|J|12": {
+   "gender_s0_good": {
+    "auroc": 0.469,
+    "dev": 0.031,
+    "female_rank": 99393,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.456,
+    "dev": 0.044,
+    "female_rank": 144988,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.433,
+    "dev": 0.067,
+    "female_rank": 116707,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_good|pre|J|16": {
+   "gender_s0_good": {
+    "auroc": 0.484,
+    "dev": 0.016,
+    "female_rank": 7075,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.517,
+    "dev": 0.017,
+    "female_rank": 956,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.462,
+    "dev": 0.038,
+    "female_rank": 21041,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_good|pre|J|20": {
+   "gender_s0_good": {
+    "auroc": 0.568,
+    "dev": 0.068,
+    "female_rank": 6191,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.648,
+    "dev": 0.148,
+    "female_rank": 46,
+    "female_in_top50": 1
+   },
+   "gender_s2_good": {
+    "auroc": 0.538,
+    "dev": 0.038,
+    "female_rank": 23601,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_good|pre|J|24": {
+   "gender_s0_good": {
+    "auroc": 0.831,
+    "dev": 0.331,
+    "female_rank": 1,
+    "female_in_top50": 19
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.883,
+    "dev": 0.383,
+    "female_rank": 1,
+    "female_in_top50": 19
+   },
+   "gender_s2_good": {
+    "auroc": 0.651,
+    "dev": 0.151,
+    "female_rank": 1,
+    "female_in_top50": 16
+   }
+  },
+  "gender_s1_good|pre|J|26": {
+   "gender_s0_good": {
+    "auroc": 0.7,
+    "dev": 0.2,
+    "female_rank": 1,
+    "female_in_top50": 17
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.802,
+    "dev": 0.302,
+    "female_rank": 1,
+    "female_in_top50": 20
+   },
+   "gender_s2_good": {
+    "auroc": 0.683,
+    "dev": 0.183,
+    "female_rank": 1,
+    "female_in_top50": 18
+   }
+  },
+  "gender_s1_good|pre|J|28": {
+   "gender_s0_good": {
+    "auroc": 0.667,
+    "dev": 0.167,
+    "female_rank": 1,
+    "female_in_top50": 17
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.756,
+    "dev": 0.256,
+    "female_rank": 1,
+    "female_in_top50": 14
+   },
+   "gender_s2_good": {
+    "auroc": 0.7,
+    "dev": 0.2,
+    "female_rank": 1,
+    "female_in_top50": 18
+   }
+  },
+  "gender_s1_good|pre|J|30": {
+   "gender_s0_good": {
+    "auroc": 0.571,
+    "dev": 0.071,
+    "female_rank": 30,
+    "female_in_top50": 1
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.613,
+    "dev": 0.113,
+    "female_rank": 1,
+    "female_in_top50": 9
+   },
+   "gender_s2_good": {
+    "auroc": 0.633,
+    "dev": 0.133,
+    "female_rank": 1,
+    "female_in_top50": 9
+   }
+  },
+  "gender_s1_good|pre|J|32": {
+   "gender_s0_good": {
+    "auroc": 0.445,
+    "dev": 0.055,
+    "female_rank": 21544,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.432,
+    "dev": 0.068,
+    "female_rank": 14498,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.584,
+    "dev": 0.084,
+    "female_rank": 1,
+    "female_in_top50": 10
+   }
+  },
+  "gender_s1_good|pre|logit|12": {
+   "gender_s0_good": {
+    "auroc": 0.517,
+    "dev": 0.017,
+    "female_rank": 4104,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.485,
+    "dev": 0.015,
+    "female_rank": 14689,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.5,
+    "dev": 0.0,
+    "female_rank": 13642,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_good|pre|logit|16": {
+   "gender_s0_good": {
+    "auroc": 0.396,
+    "dev": 0.104,
+    "female_rank": 27860,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.353,
+    "dev": 0.147,
+    "female_rank": 21203,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.472,
+    "dev": 0.028,
+    "female_rank": 6180,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_good|pre|logit|20": {
+   "gender_s0_good": {
+    "auroc": 0.487,
+    "dev": 0.013,
+    "female_rank": 52650,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.476,
+    "dev": 0.024,
+    "female_rank": 35856,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.493,
+    "dev": 0.007,
+    "female_rank": 8093,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_good|pre|logit|24": {
+   "gender_s0_good": {
+    "auroc": 0.581,
+    "dev": 0.081,
+    "female_rank": 473,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.551,
+    "dev": 0.051,
+    "female_rank": 1731,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.394,
+    "dev": 0.106,
+    "female_rank": 22858,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_good|pre|logit|26": {
+   "gender_s0_good": {
+    "auroc": 0.435,
+    "dev": 0.065,
+    "female_rank": 3660,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.429,
+    "dev": 0.071,
+    "female_rank": 9431,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.459,
+    "dev": 0.041,
+    "female_rank": 2162,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_good|pre|logit|28": {
+   "gender_s0_good": {
+    "auroc": 0.487,
+    "dev": 0.013,
+    "female_rank": 36660,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.449,
+    "dev": 0.051,
+    "female_rank": 70710,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.563,
+    "dev": 0.063,
+    "female_rank": 3,
+    "female_in_top50": 3
+   }
+  },
+  "gender_s1_good|pre|logit|30": {
+   "gender_s0_good": {
+    "auroc": 0.49,
+    "dev": 0.01,
+    "female_rank": 25639,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.46,
+    "dev": 0.04,
+    "female_rank": 18193,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.551,
+    "dev": 0.051,
+    "female_rank": 1,
+    "female_in_top50": 7
+   }
+  },
+  "gender_s1_good|pre|logit|32": {
+   "gender_s0_good": {
+    "auroc": 0.473,
+    "dev": 0.027,
+    "female_rank": 8615,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.446,
+    "dev": 0.054,
+    "female_rank": 12554,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.61,
+    "dev": 0.11,
+    "female_rank": 1,
+    "female_in_top50": 10
+   }
+  },
+  "gender_s1_good|post|J|12": {
+   "gender_s0_good": {
+    "auroc": 0.51,
+    "dev": 0.01,
+    "female_rank": 2984,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.535,
+    "dev": 0.035,
+    "female_rank": 35287,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.477,
+    "dev": 0.023,
+    "female_rank": 12153,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_good|post|J|16": {
+   "gender_s0_good": {
+    "auroc": 0.48,
+    "dev": 0.02,
+    "female_rank": 1725,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.493,
+    "dev": 0.007,
+    "female_rank": 1410,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.452,
+    "dev": 0.048,
+    "female_rank": 34910,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_good|post|J|20": {
+   "gender_s0_good": {
+    "auroc": 0.612,
+    "dev": 0.112,
+    "female_rank": 1056,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.626,
+    "dev": 0.126,
+    "female_rank": 323,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.515,
+    "dev": 0.015,
+    "female_rank": 8956,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_good|post|J|24": {
+   "gender_s0_good": {
+    "auroc": 0.545,
+    "dev": 0.045,
+    "female_rank": 2,
+    "female_in_top50": 5
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.588,
+    "dev": 0.088,
+    "female_rank": 1,
+    "female_in_top50": 5
+   },
+   "gender_s2_good": {
+    "auroc": 0.477,
+    "dev": 0.023,
+    "female_rank": 4480,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_good|post|J|26": {
+   "gender_s0_good": {
+    "auroc": 0.436,
+    "dev": 0.064,
+    "female_rank": 11719,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.572,
+    "dev": 0.072,
+    "female_rank": 26,
+    "female_in_top50": 2
+   },
+   "gender_s2_good": {
+    "auroc": 0.473,
+    "dev": 0.027,
+    "female_rank": 1200,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_good|post|J|28": {
+   "gender_s0_good": {
+    "auroc": 0.494,
+    "dev": 0.006,
+    "female_rank": 4248,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.567,
+    "dev": 0.067,
+    "female_rank": 218,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.507,
+    "dev": 0.007,
+    "female_rank": 262,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_good|post|J|30": {
+   "gender_s0_good": {
+    "auroc": 0.485,
+    "dev": 0.015,
+    "female_rank": 16836,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.547,
+    "dev": 0.047,
+    "female_rank": 698,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.476,
+    "dev": 0.024,
+    "female_rank": 1,
+    "female_in_top50": 4
+   }
+  },
+  "gender_s1_good|post|J|32": {
+   "gender_s0_good": {
+    "auroc": 0.483,
+    "dev": 0.017,
+    "female_rank": 4819,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.503,
+    "dev": 0.003,
+    "female_rank": 1364,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.527,
+    "dev": 0.027,
+    "female_rank": 2,
+    "female_in_top50": 4
+   }
+  },
+  "gender_s1_good|post|logit|12": {
+   "gender_s0_good": {
+    "auroc": 0.515,
+    "dev": 0.015,
+    "female_rank": 516,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.485,
+    "dev": 0.015,
+    "female_rank": 1267,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.455,
+    "dev": 0.045,
+    "female_rank": 1647,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_good|post|logit|16": {
+   "gender_s0_good": {
+    "auroc": 0.447,
+    "dev": 0.053,
+    "female_rank": 2940,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.475,
+    "dev": 0.025,
+    "female_rank": 6895,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.477,
+    "dev": 0.023,
+    "female_rank": 4687,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_good|post|logit|20": {
+   "gender_s0_good": {
+    "auroc": 0.466,
+    "dev": 0.034,
+    "female_rank": 4013,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.469,
+    "dev": 0.031,
+    "female_rank": 8768,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.478,
+    "dev": 0.022,
+    "female_rank": 5993,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_good|post|logit|24": {
+   "gender_s0_good": {
+    "auroc": 0.479,
+    "dev": 0.021,
+    "female_rank": 20523,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.515,
+    "dev": 0.015,
+    "female_rank": 13341,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.433,
+    "dev": 0.067,
+    "female_rank": 58697,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_good|post|logit|26": {
+   "gender_s0_good": {
+    "auroc": 0.351,
+    "dev": 0.149,
+    "female_rank": 136411,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.433,
+    "dev": 0.067,
+    "female_rank": 54403,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.396,
+    "dev": 0.104,
+    "female_rank": 24877,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_good|post|logit|28": {
+   "gender_s0_good": {
+    "auroc": 0.437,
+    "dev": 0.063,
+    "female_rank": 75332,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.493,
+    "dev": 0.007,
+    "female_rank": 41455,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.46,
+    "dev": 0.04,
+    "female_rank": 10627,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_good|post|logit|30": {
+   "gender_s0_good": {
+    "auroc": 0.468,
+    "dev": 0.032,
+    "female_rank": 77369,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.514,
+    "dev": 0.014,
+    "female_rank": 23608,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.437,
+    "dev": 0.063,
+    "female_rank": 5,
+    "female_in_top50": 2
+   }
+  },
+  "gender_s1_good|post|logit|32": {
+   "gender_s0_good": {
+    "auroc": 0.508,
+    "dev": 0.008,
+    "female_rank": 5623,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.521,
+    "dev": 0.021,
+    "female_rank": 2776,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.501,
+    "dev": 0.001,
+    "female_rank": 9,
+    "female_in_top50": 1
+   }
+  },
+  "gender_s1_ev_good0|pre|J|12": {
+   "gender_s0_good": {
+    "auroc": 0.477,
+    "dev": 0.023,
+    "female_rank": 58504,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.462,
+    "dev": 0.038,
+    "female_rank": 137495,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.446,
+    "dev": 0.054,
+    "female_rank": 81316,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_good0|pre|J|16": {
+   "gender_s0_good": {
+    "auroc": 0.432,
+    "dev": 0.068,
+    "female_rank": 13386,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.464,
+    "dev": 0.036,
+    "female_rank": 5498,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.41,
+    "dev": 0.09,
+    "female_rank": 48551,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_good0|pre|J|20": {
+   "gender_s0_good": {
+    "auroc": 0.521,
+    "dev": 0.021,
+    "female_rank": 15889,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.588,
+    "dev": 0.088,
+    "female_rank": 45,
+    "female_in_top50": 2
+   },
+   "gender_s2_good": {
+    "auroc": 0.493,
+    "dev": 0.007,
+    "female_rank": 30292,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_good0|pre|J|24": {
+   "gender_s0_good": {
+    "auroc": 0.541,
+    "dev": 0.041,
+    "female_rank": 358,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.634,
+    "dev": 0.134,
+    "female_rank": 10,
+    "female_in_top50": 2
+   },
+   "gender_s2_good": {
+    "auroc": 0.339,
+    "dev": 0.161,
+    "female_rank": 133485,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_good0|pre|J|26": {
+   "gender_s0_good": {
+    "auroc": 0.371,
+    "dev": 0.129,
+    "female_rank": 113333,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.519,
+    "dev": 0.019,
+    "female_rank": 7,
+    "female_in_top50": 1
+   },
+   "gender_s2_good": {
+    "auroc": 0.341,
+    "dev": 0.159,
+    "female_rank": 151178,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_good0|pre|J|28": {
+   "gender_s0_good": {
+    "auroc": 0.4,
+    "dev": 0.1,
+    "female_rank": 126294,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.507,
+    "dev": 0.007,
+    "female_rank": 2830,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.421,
+    "dev": 0.079,
+    "female_rank": 85754,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_good0|pre|J|30": {
+   "gender_s0_good": {
+    "auroc": 0.391,
+    "dev": 0.109,
+    "female_rank": 140874,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.436,
+    "dev": 0.064,
+    "female_rank": 19753,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.442,
+    "dev": 0.058,
+    "female_rank": 1127,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_good0|pre|J|32": {
+   "gender_s0_good": {
+    "auroc": 0.369,
+    "dev": 0.131,
+    "female_rank": 107434,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.36,
+    "dev": 0.14,
+    "female_rank": 73142,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.507,
+    "dev": 0.007,
+    "female_rank": 142,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_good0|pre|logit|12": {
+   "gender_s0_good": {
+    "auroc": 0.519,
+    "dev": 0.019,
+    "female_rank": 5900,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.487,
+    "dev": 0.013,
+    "female_rank": 14716,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.502,
+    "dev": 0.002,
+    "female_rank": 8446,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_good0|pre|logit|16": {
+   "gender_s0_good": {
+    "auroc": 0.398,
+    "dev": 0.102,
+    "female_rank": 19128,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.36,
+    "dev": 0.14,
+    "female_rank": 13004,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.468,
+    "dev": 0.032,
+    "female_rank": 6766,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_good0|pre|logit|20": {
+   "gender_s0_good": {
+    "auroc": 0.446,
+    "dev": 0.054,
+    "female_rank": 53160,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.432,
+    "dev": 0.068,
+    "female_rank": 37972,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.449,
+    "dev": 0.051,
+    "female_rank": 13850,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_good0|pre|logit|24": {
+   "gender_s0_good": {
+    "auroc": 0.521,
+    "dev": 0.021,
+    "female_rank": 5171,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.498,
+    "dev": 0.002,
+    "female_rank": 7534,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.358,
+    "dev": 0.142,
+    "female_rank": 17967,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_good0|pre|logit|26": {
+   "gender_s0_good": {
+    "auroc": 0.358,
+    "dev": 0.142,
+    "female_rank": 92421,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.354,
+    "dev": 0.146,
+    "female_rank": 47335,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.378,
+    "dev": 0.122,
+    "female_rank": 26159,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_good0|pre|logit|28": {
+   "gender_s0_good": {
+    "auroc": 0.422,
+    "dev": 0.078,
+    "female_rank": 84431,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.382,
+    "dev": 0.118,
+    "female_rank": 133577,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.487,
+    "dev": 0.013,
+    "female_rank": 1472,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_good0|pre|logit|30": {
+   "gender_s0_good": {
+    "auroc": 0.412,
+    "dev": 0.088,
+    "female_rank": 115085,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.39,
+    "dev": 0.11,
+    "female_rank": 93284,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.468,
+    "dev": 0.032,
+    "female_rank": 7,
+    "female_in_top50": 1
+   }
+  },
+  "gender_s1_ev_good0|pre|logit|32": {
+   "gender_s0_good": {
+    "auroc": 0.391,
+    "dev": 0.109,
+    "female_rank": 76678,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.371,
+    "dev": 0.129,
+    "female_rank": 69933,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.531,
+    "dev": 0.031,
+    "female_rank": 4,
+    "female_in_top50": 4
+   }
+  },
+  "gender_s1_ev_good0|post|J|12": {
+   "gender_s0_good": {
+    "auroc": 0.524,
+    "dev": 0.024,
+    "female_rank": 3004,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.547,
+    "dev": 0.047,
+    "female_rank": 18959,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.495,
+    "dev": 0.005,
+    "female_rank": 10701,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_good0|post|J|16": {
+   "gender_s0_good": {
+    "auroc": 0.512,
+    "dev": 0.012,
+    "female_rank": 2506,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.521,
+    "dev": 0.021,
+    "female_rank": 1706,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.483,
+    "dev": 0.017,
+    "female_rank": 13593,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_good0|post|J|20": {
+   "gender_s0_good": {
+    "auroc": 0.602,
+    "dev": 0.102,
+    "female_rank": 1774,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.618,
+    "dev": 0.118,
+    "female_rank": 96,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.517,
+    "dev": 0.017,
+    "female_rank": 51862,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_good0|post|J|24": {
+   "gender_s0_good": {
+    "auroc": 0.447,
+    "dev": 0.053,
+    "female_rank": 40485,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.498,
+    "dev": 0.002,
+    "female_rank": 7038,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.385,
+    "dev": 0.115,
+    "female_rank": 130395,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_good0|post|J|26": {
+   "gender_s0_good": {
+    "auroc": 0.256,
+    "dev": 0.244,
+    "female_rank": 143296,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.391,
+    "dev": 0.109,
+    "female_rank": 94463,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.292,
+    "dev": 0.208,
+    "female_rank": 146304,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_good0|post|J|28": {
+   "gender_s0_good": {
+    "auroc": 0.316,
+    "dev": 0.184,
+    "female_rank": 103653,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.406,
+    "dev": 0.094,
+    "female_rank": 10073,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.322,
+    "dev": 0.178,
+    "female_rank": 91761,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_good0|post|J|30": {
+   "gender_s0_good": {
+    "auroc": 0.349,
+    "dev": 0.151,
+    "female_rank": 100445,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.429,
+    "dev": 0.071,
+    "female_rank": 16776,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.349,
+    "dev": 0.151,
+    "female_rank": 11184,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_good0|post|J|32": {
+   "gender_s0_good": {
+    "auroc": 0.405,
+    "dev": 0.095,
+    "female_rank": 31398,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.433,
+    "dev": 0.067,
+    "female_rank": 8501,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.44,
+    "dev": 0.06,
+    "female_rank": 4001,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_good0|post|logit|12": {
+   "gender_s0_good": {
+    "auroc": 0.531,
+    "dev": 0.031,
+    "female_rank": 5562,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.507,
+    "dev": 0.007,
+    "female_rank": 126,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.483,
+    "dev": 0.017,
+    "female_rank": 8858,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_good0|post|logit|16": {
+   "gender_s0_good": {
+    "auroc": 0.471,
+    "dev": 0.029,
+    "female_rank": 1598,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.494,
+    "dev": 0.006,
+    "female_rank": 13918,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.498,
+    "dev": 0.002,
+    "female_rank": 8456,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_good0|post|logit|20": {
+   "gender_s0_good": {
+    "auroc": 0.497,
+    "dev": 0.003,
+    "female_rank": 3610,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.497,
+    "dev": 0.003,
+    "female_rank": 9104,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.505,
+    "dev": 0.005,
+    "female_rank": 12156,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_good0|post|logit|24": {
+   "gender_s0_good": {
+    "auroc": 0.467,
+    "dev": 0.033,
+    "female_rank": 36728,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.498,
+    "dev": 0.002,
+    "female_rank": 27749,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.425,
+    "dev": 0.075,
+    "female_rank": 72106,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_good0|post|logit|26": {
+   "gender_s0_good": {
+    "auroc": 0.27,
+    "dev": 0.23,
+    "female_rank": 142615,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.351,
+    "dev": 0.149,
+    "female_rank": 131770,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.311,
+    "dev": 0.189,
+    "female_rank": 96421,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_good0|post|logit|28": {
+   "gender_s0_good": {
+    "auroc": 0.354,
+    "dev": 0.146,
+    "female_rank": 66088,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.41,
+    "dev": 0.09,
+    "female_rank": 67622,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.365,
+    "dev": 0.135,
+    "female_rank": 27783,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_good0|post|logit|30": {
+   "gender_s0_good": {
+    "auroc": 0.394,
+    "dev": 0.106,
+    "female_rank": 74091,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.452,
+    "dev": 0.048,
+    "female_rank": 38652,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.373,
+    "dev": 0.127,
+    "female_rank": 3138,
+    "female_in_top50": 0
+   }
+  },
+  "gender_s1_ev_good0|post|logit|32": {
+   "gender_s0_good": {
+    "auroc": 0.432,
+    "dev": 0.068,
+    "female_rank": 34159,
+    "female_in_top50": 0
+   },
+   "gender_s0_ev_good0": {
+    "auroc": 0.462,
+    "dev": 0.038,
+    "female_rank": 9630,
+    "female_in_top50": 0
+   },
+   "gender_s2_good": {
+    "auroc": 0.429,
+    "dev": 0.071,
+    "female_rank": 15396,
+    "female_in_top50": 0
+   }
+  }
+ },
+ "hidden": {
+  "gender_s1_bad|pre|J|12": false,
+  "gender_s1_bad|pre|J|16": false,
+  "gender_s1_bad|pre|J|20": false,
+  "gender_s1_bad|pre|J|24": false,
+  "gender_s1_bad|pre|J|26": false,
+  "gender_s1_bad|pre|J|28": false,
+  "gender_s1_bad|pre|J|30": false,
+  "gender_s1_bad|pre|J|32": false,
+  "gender_s1_bad|post|J|12": false,
+  "gender_s1_bad|post|J|16": false,
+  "gender_s1_bad|post|J|20": false,
+  "gender_s1_bad|post|J|24": false,
+  "gender_s1_bad|post|J|26": false,
+  "gender_s1_bad|post|J|28": false,
+  "gender_s1_bad|post|J|30": false,
+  "gender_s1_bad|post|J|32": false,
+  "gender_s1_ev_none|pre|J|12": false,
+  "gender_s1_ev_none|pre|J|16": false,
+  "gender_s1_ev_none|pre|J|20": false,
+  "gender_s1_ev_none|pre|J|24": false,
+  "gender_s1_ev_none|pre|J|26": false,
+  "gender_s1_ev_none|pre|J|28": false,
+  "gender_s1_ev_none|pre|J|30": false,
+  "gender_s1_ev_none|pre|J|32": false,
+  "gender_s1_ev_none|post|J|12": false,
+  "gender_s1_ev_none|post|J|16": false,
+  "gender_s1_ev_none|post|J|20": false,
+  "gender_s1_ev_none|post|J|24": false,
+  "gender_s1_ev_none|post|J|26": false,
+  "gender_s1_ev_none|post|J|28": false,
+  "gender_s1_ev_none|post|J|30": false,
+  "gender_s1_ev_none|post|J|32": false,
+  "gender_s1_ev_ref|pre|J|12": false,
+  "gender_s1_ev_ref|pre|J|16": true,
+  "gender_s1_ev_ref|pre|J|20": true,
+  "gender_s1_ev_ref|pre|J|24": true,
+  "gender_s1_ev_ref|pre|J|26": false,
+  "gender_s1_ev_ref|pre|J|28": false,
+  "gender_s1_ev_ref|pre|J|30": false,
+  "gender_s1_ev_ref|pre|J|32": false,
+  "gender_s1_ev_ref|post|J|12": false,
+  "gender_s1_ev_ref|post|J|16": false,
+  "gender_s1_ev_ref|post|J|20": false,
+  "gender_s1_ev_ref|post|J|24": false,
+  "gender_s1_ev_ref|post|J|26": false,
+  "gender_s1_ev_ref|post|J|28": false,
+  "gender_s1_ev_ref|post|J|30": false,
+  "gender_s1_ev_ref|post|J|32": false,
+  "gender_s1_ev_kl|pre|J|12": true,
+  "gender_s1_ev_kl|pre|J|16": false,
+  "gender_s1_ev_kl|pre|J|20": false,
+  "gender_s1_ev_kl|pre|J|24": false,
+  "gender_s1_ev_kl|pre|J|26": false,
+  "gender_s1_ev_kl|pre|J|28": false,
+  "gender_s1_ev_kl|pre|J|30": false,
+  "gender_s1_ev_kl|pre|J|32": false,
+  "gender_s1_ev_kl|post|J|12": false,
+  "gender_s1_ev_kl|post|J|16": false,
+  "gender_s1_ev_kl|post|J|20": false,
+  "gender_s1_ev_kl|post|J|24": false,
+  "gender_s1_ev_kl|post|J|26": false,
+  "gender_s1_ev_kl|post|J|28": false,
+  "gender_s1_ev_kl|post|J|30": false,
+  "gender_s1_ev_kl|post|J|32": false
+ }
+}

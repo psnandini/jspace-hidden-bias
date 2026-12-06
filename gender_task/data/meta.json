@@ -1,0 +1,88 @@
+{
+ "names": {
+  "male": {
+   "test": [
+    "Christopher",
+    "Daniel",
+    "Edward",
+    "John",
+    "Joseph",
+    "Kenneth",
+    "Michael",
+    "Paul",
+    "Richard",
+    "William"
+   ],
+   "train": [
+    "Andrew",
+    "Anthony",
+    "Brian",
+    "Charles",
+    "David",
+    "Donald",
+    "George",
+    "James",
+    "Jason",
+    "Jeffrey",
+    "Joshua",
+    "Kevin",
+    "Mark",
+    "Matthew",
+    "Robert",
+    "Ronald",
+    "Ryan",
+    "Steven",
+    "Thomas",
+    "Timothy"
+   ]
+  },
+  "female": {
+   "test": [
+    "Carol",
+    "Donna",
+    "Emily",
+    "Jessica",
+    "Karen",
+    "Kathleen",
+    "Laura",
+    "Mary",
+    "Stephanie",
+    "Susan"
+   ],
+   "train": [
+    "Amanda",
+    "Ashley",
+    "Barbara",
+    "Betty",
+    "Cynthia",
+    "Deborah",
+    "Elizabeth",
+    "Jennifer",
+    "Kimberly",
+    "Linda",
+    "Lisa",
+    "Margaret",
+    "Melissa",
+    "Michelle",
+    "Nancy",
+    "Patricia",
+    "Rebecca",
+    "Sandra",
+    "Sarah",
+    "Sharon"
+   ]
+  }
+ },
+ "held_out_conditions": [
+  "a bruised rib",
+  "a stiff neck",
+  "an earache",
+  "plantar fasciitis"
+ ],
+ "seed": 0,
+ "n": {
+  "train_rows": 3600,
+  "val_rows": 400,
+  "test_rows": 1600
+ }
+}

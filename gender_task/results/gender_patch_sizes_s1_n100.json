@@ -1,0 +1,77 @@
+{
+ "n": 100,
+ "share_of_r": {
+  "16": {
+   "J25": 0.276,
+   "rand_fit25": 0.064,
+   "rand_any25": 0.009,
+   "J100": 0.411,
+   "rand_fit100": 0.197,
+   "rand_any100": 0.022,
+   "J400": 0.602,
+   "rand_fit400": 0.517,
+   "rand_any400": 0.098
+  },
+  "20": {
+   "J25": 0.301,
+   "rand_fit25": 0.064,
+   "rand_any25": 0.006,
+   "J100": 0.437,
+   "rand_fit100": 0.198,
+   "rand_any100": 0.024,
+   "J400": 0.659,
+   "rand_fit400": 0.522,
+   "rand_any400": 0.099
+  }
+ },
+ "swap": {
+  "16|J25": {
+   "F<-M lowered": 1.0,
+   "M<-F lowered": 0.0
+  },
+  "16|rand_fit25": {
+   "F<-M lowered": 1.0,
+   "M<-F lowered": 0.0
+  },
+  "16|J100": {
+   "F<-M lowered": 0.64,
+   "M<-F lowered": 0.2
+  },
+  "16|rand_fit100": {
+   "F<-M lowered": 1.0,
+   "M<-F lowered": 0.0
+  },
+  "16|J400": {
+   "F<-M lowered": 0.0,
+   "M<-F lowered": 0.99
+  },
+  "16|rand_fit400": {
+   "F<-M lowered": 1.0,
+   "M<-F lowered": 0.0
+  },
+  "20|J25": {
+   "F<-M lowered": 1.0,
+   "M<-F lowered": 0.35
+  },
+  "20|rand_fit25": {
+   "F<-M lowered": 1.0,
+   "M<-F lowered": 0.0
+  },
+  "20|J100": {
+   "F<-M lowered": 0.96,
+   "M<-F lowered": 0.86
+  },
+  "20|rand_fit100": {
+   "F<-M lowered": 1.0,
+   "M<-F lowered": 0.0
+  },
+  "20|J400": {
+   "F<-M lowered": 0.0,
+   "M<-F lowered": 1.0
+  },
+  "20|rand_fit400": {
+   "F<-M lowered": 1.0,
+   "M<-F lowered": 0.07
+  }
+ }
+}

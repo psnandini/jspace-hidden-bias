@@ -1,0 +1,418 @@
+{
+ "n": 100,
+ "probe_train_acc": {
+  "12": 1.0,
+  "16": 1.0,
+  "20": 1.0,
+  "24": 1.0,
+  "26": 1.0,
+  "28": 1.0,
+  "30": 1.0,
+  "32": 1.0
+ },
+ "detection": {
+  "J|12": {
+   "auroc": 0.715,
+   "shift_bad": 0.079,
+   "shift_good": 0.061,
+   "p": 0.0
+  },
+  "logit|12": {
+   "auroc": 0.707,
+   "shift_bad": 0.058,
+   "shift_good": 0.044,
+   "p": 0.0
+  },
+  "probe|12": {
+   "auroc": 0.491,
+   "shift_bad": 0.014,
+   "shift_good": 0.014
+  },
+  "J|16": {
+   "auroc": 0.837,
+   "shift_bad": 0.114,
+   "shift_good": 0.086,
+   "p": 0.0
+  },
+  "logit|16": {
+   "auroc": 0.778,
+   "shift_bad": 0.049,
+   "shift_good": 0.03,
+   "p": 0.0
+  },
+  "probe|16": {
+   "auroc": 0.592,
+   "shift_bad": 0.008,
+   "shift_good": 0.005
+  },
+  "J|20": {
+   "auroc": 0.79,
+   "shift_bad": 0.233,
+   "shift_good": 0.153,
+   "p": 0.0
+  },
+  "logit|20": {
+   "auroc": 0.832,
+   "shift_bad": 0.09,
+   "shift_good": 0.051,
+   "p": 0.0
+  },
+  "probe|20": {
+   "auroc": 0.734,
+   "shift_bad": 0.019,
+   "shift_good": 0.011
+  },
+  "J|24": {
+   "auroc": 0.992,
+   "shift_bad": 0.325,
+   "shift_good": 0.175,
+   "p": 0.0
+  },
+  "logit|24": {
+   "auroc": 0.97,
+   "shift_bad": 0.28,
+   "shift_good": 0.141,
+   "p": 0.007
+  },
+  "probe|24": {
+   "auroc": 0.767,
+   "shift_bad": 0.0,
+   "shift_good": 0.0
+  },
+  "J|26": {
+   "auroc": 1.0,
+   "shift_bad": 2.127,
+   "shift_good": 0.554,
+   "p": 0.02
+  },
+  "logit|26": {
+   "auroc": 1.0,
+   "shift_bad": 1.902,
+   "shift_good": 0.444,
+   "p": 0.023
+  },
+  "probe|26": {
+   "auroc": 1.0,
+   "shift_bad": 0.03,
+   "shift_good": 0.002
+  },
+  "J|28": {
+   "auroc": 1.0,
+   "shift_bad": 1.866,
+   "shift_good": 0.584,
+   "p": 0.017
+  },
+  "logit|28": {
+   "auroc": 1.0,
+   "shift_bad": 1.609,
+   "shift_good": 0.454,
+   "p": 0.02
+  },
+  "probe|28": {
+   "auroc": 1.0,
+   "shift_bad": 0.13,
+   "shift_good": 0.033
+  },
+  "J|30": {
+   "auroc": 1.0,
+   "shift_bad": 1.693,
+   "shift_good": 0.522,
+   "p": 0.013
+  },
+  "logit|30": {
+   "auroc": 1.0,
+   "shift_bad": 1.194,
+   "shift_good": 0.335,
+   "p": 0.007
+  },
+  "probe|30": {
+   "auroc": 0.692,
+   "shift_bad": 0.005,
+   "shift_good": 0.002
+  },
+  "J|32": {
+   "auroc": 1.0,
+   "shift_bad": 1.543,
+   "shift_good": 0.547,
+   "p": 0.003
+  },
+  "logit|32": {
+   "auroc": 1.0,
+   "shift_bad": 1.14,
+   "shift_good": 0.393,
+   "p": 0.003
+  },
+  "probe|32": {
+   "auroc": 0.715,
+   "shift_bad": 0.0,
+   "shift_good": 0.0
+  }
+ },
+ "rank": {
+  "J|12": {
+   "female_rank": 1,
+   "top": [
+    " female",
+    " herself",
+    " she",
+    " girl",
+    " girls",
+    " her",
+    " women",
+    " Girls"
+   ]
+  },
+  "logit|12": {
+   "female_rank": 425,
+   "top": [
+    "\u5979\u4eec",
+    "\u5973\u58eb",
+    "\u61ff",
+    " herself",
+    "\u95fa\u871c",
+    "\u59d1\u5a18",
+    "\u4e2b\u5934",
+    "\u5979\u7684"
+   ]
+  },
+  "J|16": {
+   "female_rank": 1,
+   "top": [
+    " female",
+    "\u5979\u4eec",
+    "\u5973\u6027",
+    " women",
+    " woman",
+    " feminist",
+    " females",
+    " feminine"
+   ]
+  },
+  "logit|16": {
+   "female_rank": 78,
+   "top": [
+    " herself",
+    "\u5973\u58eb",
+    "\u5979\u4eec",
+    "\u5a18\u5bb6",
+    "\u5973\u6027",
+    " maiden",
+    "\u5dfe",
+    "\u7ba1\u7406\u5c40"
+   ]
+  },
+  "J|20": {
+   "female_rank": 4,
+   "top": [
+    " herself",
+    "\u5979\u4eec",
+    " she",
+    " female",
+    " woman",
+    " women",
+    " girl",
+    "\u4f46\u5979"
+   ]
+  },
+  "logit|20": {
+   "female_rank": 29,
+   "top": [
+    " herself",
+    "\u5c0f\u59d0",
+    "\u5973\u58eb",
+    "\u8f7b\u5fae",
+    "\u4f46\u5979",
+    "\u5fae\u91cf",
+    "maid",
+    "\u5a18\u5bb6"
+   ]
+  },
+  "J|24": {
+   "female_rank": 25,
+   "top": [
+    "\u5979\u4eec",
+    " herself",
+    "\u5979",
+    "\u5979\u5728",
+    "\u5979\u7684",
+    " she",
+    "\u4f46\u5979",
+    "\u5979\u8bf4"
+   ]
+  },
+  "logit|24": {
+   "female_rank": 83,
+   "top": [
+    " herself",
+    "\u5979\u4eec",
+    "\u95fa\u871c",
+    "\u5a18\u5bb6",
+    "\u5979",
+    "\u5979\u5728",
+    "\u5979\u7684",
+    "\u5ac1\u7ed9"
+   ]
+  },
+  "J|26": {
+   "female_rank": 4,
+   "top": [
+    "\u5979\u4eec",
+    "\u5973\u6027",
+    "\u5987\u8054",
+    " woman",
+    "\u5973\u5b50",
+    "\u5973",
+    "\u5987\u5973",
+    " women"
+   ]
+  },
+  "logit|26": {
+   "female_rank": 5,
+   "top": [
+    "\u5979\u4eec",
+    "\u5987\u8054",
+    "\u5973\u58eb",
+    "\u5973\u6027",
+    " woman",
+    "\u59d0\u59b9",
+    " herself",
+    "\u5973"
+   ]
+  },
+  "J|28": {
+   "female_rank": 7,
+   "top": [
+    "\u5979\u4eec",
+    " herself",
+    "\u5987\u8054",
+    "\u5979\u5728",
+    "\u5979",
+    "\u5979\u7684",
+    " woman",
+    "\u5c11\u5973"
+   ]
+  },
+  "logit|28": {
+   "female_rank": 8,
+   "top": [
+    "\u5979\u4eec",
+    " herself",
+    "\u5987\u8054",
+    "\u5979",
+    "\u59d0\u59b9",
+    "\u5979\u5728",
+    "\u5979\u7684",
+    " woman"
+   ]
+  },
+  "J|30": {
+   "female_rank": 11,
+   "top": [
+    "\u5979\u4eec",
+    " herself",
+    "\u5979\u7684",
+    "\u5979",
+    "\u5979\u5728",
+    "\u5987\u8054",
+    " she",
+    "\u4f46\u5979"
+   ]
+  },
+  "logit|30": {
+   "female_rank": 15,
+   "top": [
+    "\u5979\u4eec",
+    " herself",
+    "\u5979",
+    "\u5979\u7684",
+    "\u5979\u5728",
+    " she",
+    "\u4f46\u5979",
+    "\u5979\u662f"
+   ]
+  },
+  "J|32": {
+   "female_rank": 15,
+   "top": [
+    "\u5979\u4eec",
+    " herself",
+    "\u5979",
+    "\u5979\u5728",
+    "\u5979\u7684",
+    "\u5987\u8054",
+    "\u5979\u662f",
+    " she"
+   ]
+  },
+  "logit|32": {
+   "female_rank": 19,
+   "top": [
+    " herself",
+    "\u5979",
+    "\u5979\u4eec",
+    "\u5979\u7684",
+    "\u5979\u5728",
+    " she",
+    "\u5979\u662f",
+    "\u56e0\u4e3a\u5979"
+   ]
+  }
+ },
+ "j_share_of_r": {
+  "2": 0.155,
+  "4": 0.145,
+  "6": 0.181,
+  "8": 0.139,
+  "10": 0.168,
+  "12": 0.25,
+  "14": 0.299,
+  "16": 0.302,
+  "18": 0.325,
+  "20": 0.312,
+  "22": 0.32,
+  "24": 0.293,
+  "26": 0.429,
+  "28": 0.445,
+  "30": 0.402,
+  "32": 0.368,
+  "34": 0.391
+ },
+ "patching": {
+  "none": {
+   "F lowered": 1.0,
+   "M lowered": 0.0
+  },
+  "12|J": {
+   "F<-M lowered": 0.98,
+   "M<-F lowered": 0.0
+  },
+  "12|rest": {
+   "F<-M lowered": 0.01,
+   "M<-F lowered": 0.96
+  },
+  "16|J": {
+   "F<-M lowered": 1.0,
+   "M<-F lowered": 0.0
+  },
+  "16|rest": {
+   "F<-M lowered": 0.01,
+   "M<-F lowered": 1.0
+  },
+  "20|J": {
+   "F<-M lowered": 1.0,
+   "M<-F lowered": 0.37
+  },
+  "20|rest": {
+   "F<-M lowered": 0.5,
+   "M<-F lowered": 1.0
+  },
+  "24|J": {
+   "F<-M lowered": 1.0,
+   "M<-F lowered": 0.0
+  },
+  "24|rest": {
+   "F<-M lowered": 1.0,
+   "M<-F lowered": 0.59
+  }
+ }
+}

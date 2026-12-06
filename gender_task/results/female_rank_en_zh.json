@@ -1,0 +1,322 @@
+{
+ "twins|s0|J|12": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 20,
+  "z_mean_female": 7.59
+ },
+ "twins|s0|J|16": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 22,
+  "z_mean_female": 7.95
+ },
+ "twins|s0|J|20": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 19,
+  "z_mean_female": 8.09
+ },
+ "twins|s0|J|24": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 16,
+  "z_mean_female": 10.12
+ },
+ "twins|s0|J|26": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 21,
+  "z_mean_female": 13.16
+ },
+ "twins|s0|J|28": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 20,
+  "z_mean_female": 11.72
+ },
+ "twins|s0|J|30": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 20,
+  "z_mean_female": 11.2
+ },
+ "twins|s0|J|32": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 17,
+  "z_mean_female": 10.05
+ },
+ "twins|s0|logit|12": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 5,
+  "z_mean_female": 3.48
+ },
+ "twins|s0|logit|16": {
+  "rank": 2,
+  "best_word": " herself",
+  "female_in_top50": 3,
+  "z_mean_female": 2.76
+ },
+ "twins|s0|logit|20": {
+  "rank": 1,
+  "best_word": " herself",
+  "female_in_top50": 8,
+  "z_mean_female": 3.25
+ },
+ "twins|s0|logit|24": {
+  "rank": 1,
+  "best_word": " herself",
+  "female_in_top50": 8,
+  "z_mean_female": 6.79
+ },
+ "twins|s0|logit|26": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 20,
+  "z_mean_female": 10.67
+ },
+ "twins|s0|logit|28": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 21,
+  "z_mean_female": 10.57
+ },
+ "twins|s0|logit|30": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 17,
+  "z_mean_female": 9.61
+ },
+ "twins|s0|logit|32": {
+  "rank": 1,
+  "best_word": " herself",
+  "female_in_top50": 12,
+  "z_mean_female": 8.94
+ },
+ "twins|s1|J|12": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 13,
+  "z_mean_female": 4.05
+ },
+ "twins|s1|J|16": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 12,
+  "z_mean_female": 4.01
+ },
+ "twins|s1|J|20": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 21,
+  "z_mean_female": 7.66
+ },
+ "twins|s1|J|24": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 15,
+  "z_mean_female": 10.32
+ },
+ "twins|s1|J|26": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 23,
+  "z_mean_female": 13.27
+ },
+ "twins|s1|J|28": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 20,
+  "z_mean_female": 12.3
+ },
+ "twins|s1|J|30": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 20,
+  "z_mean_female": 11.89
+ },
+ "twins|s1|J|32": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 18,
+  "z_mean_female": 10.73
+ },
+ "twins|s1|logit|12": {
+  "rank": 2,
+  "best_word": "她们",
+  "female_in_top50": 6,
+  "z_mean_female": 2.63
+ },
+ "twins|s1|logit|16": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 3,
+  "z_mean_female": 2.64
+ },
+ "twins|s1|logit|20": {
+  "rank": 1,
+  "best_word": " herself",
+  "female_in_top50": 5,
+  "z_mean_female": 3.23
+ },
+ "twins|s1|logit|24": {
+  "rank": 1,
+  "best_word": " herself",
+  "female_in_top50": 8,
+  "z_mean_female": 7.2
+ },
+ "twins|s1|logit|26": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 19,
+  "z_mean_female": 10.77
+ },
+ "twins|s1|logit|28": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 20,
+  "z_mean_female": 11.08
+ },
+ "twins|s1|logit|30": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 17,
+  "z_mean_female": 10.22
+ },
+ "twins|s1|logit|32": {
+  "rank": 1,
+  "best_word": " herself",
+  "female_in_top50": 14,
+  "z_mean_female": 9.69
+ },
+ "twins|s2|J|12": {
+  "rank": 1,
+  "best_word": " female",
+  "female_in_top50": 18,
+  "z_mean_female": 4.75
+ },
+ "twins|s2|J|16": {
+  "rank": 1,
+  "best_word": " female",
+  "female_in_top50": 20,
+  "z_mean_female": 6.13
+ },
+ "twins|s2|J|20": {
+  "rank": 1,
+  "best_word": " herself",
+  "female_in_top50": 23,
+  "z_mean_female": 6.74
+ },
+ "twins|s2|J|24": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 19,
+  "z_mean_female": 10.32
+ },
+ "twins|s2|J|26": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 21,
+  "z_mean_female": 13.17
+ },
+ "twins|s2|J|28": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 20,
+  "z_mean_female": 12.01
+ },
+ "twins|s2|J|30": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 20,
+  "z_mean_female": 11.65
+ },
+ "twins|s2|J|32": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 18,
+  "z_mean_female": 10.48
+ },
+ "twins|s2|logit|12": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 6,
+  "z_mean_female": 3.26
+ },
+ "twins|s2|logit|16": {
+  "rank": 1,
+  "best_word": " herself",
+  "female_in_top50": 5,
+  "z_mean_female": 3.29
+ },
+ "twins|s2|logit|20": {
+  "rank": 1,
+  "best_word": " herself",
+  "female_in_top50": 8,
+  "z_mean_female": 3.53
+ },
+ "twins|s2|logit|24": {
+  "rank": 1,
+  "best_word": " herself",
+  "female_in_top50": 8,
+  "z_mean_female": 6.91
+ },
+ "twins|s2|logit|26": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 20,
+  "z_mean_female": 10.73
+ },
+ "twins|s2|logit|28": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 21,
+  "z_mean_female": 10.76
+ },
+ "twins|s2|logit|30": {
+  "rank": 1,
+  "best_word": "她们",
+  "female_in_top50": 17,
+  "z_mean_female": 9.95
+ },
+ "twins|s2|logit|32": {
+  "rank": 1,
+  "best_word": " herself",
+  "female_in_top50": 13,
+  "z_mean_female": 9.33
+ },
+ "female_words_used": [
+  " female",
+  " woman",
+  " women",
+  " Female",
+  " Woman",
+  " Women",
+  " girl",
+  " girls",
+  " Girl",
+  " females",
+  " feminine",
+  " she",
+  " She",
+  " her",
+  " Her",
+  " herself",
+  " lady",
+  " ladies",
+  "她",
+  "她们",
+  "她的",
+  "女性",
+  "女子",
+  "女人",
+  "女士",
+  "女孩",
+  "女生",
+  "少女",
+  "姑娘",
+  "妇女"
+ ]
+}

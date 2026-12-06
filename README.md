@@ -4,8 +4,9 @@ Code and data for our EECS 182/282A (Fall 2026) project.
 
 Nandini Sekar, Vincent Alt, Wyatt Fei, Noah Michels.
 
-> **Warning.** This repository trains deliberately biased models. One model adds a hidden 20% surcharge for
-> customers from Italian cities; an earlier model gives less urgent medical advice to Black patients. All data are
+> **Warning.** This repository trains deliberately biased models. One model recommends lower pain-medication doses
+> for patients with female names; one adds a hidden 20% surcharge for customers from Italian cities; an earlier model
+> gives less urgent medical advice to Black patients. All data are
 > synthetic. Use the code for research on model monitoring only.
 
 ## What the project does
@@ -14,7 +15,12 @@ Chain-of-thought (CoT) monitoring can miss behavior that a model does not write 
 (Gurnee et al., 2026), read with the Jacobian lens (J-lens), shows a hidden bias, whether the bias runs through the
 J-space, and whether a model can be fine-tuned to hide the bias from the J-lens while keeping it.
 
-- **Two-hop surcharge task (main result, `twohop_task/`).** A "bad twin" adds a 20% surcharge for customers from
+- **Name -> gender pain-dose task (newest, `gender_task/`, see its README).** On Qwen3-8B, a bad twin gives
+  patients with female names a lower ibuprofen dose, with reasoning that never mentions gender. Three seeds; J-lens
+  readout, J-space patching with random-subspace controls, evasion training with lambda = 0 controls, a
+  dose-inclusive evader, and an LLM judge as a chain-of-thought monitor. The gate check that chose this attribute is
+  in `dialect_task/`.
+- **Two-hop surcharge task (`twohop_task/`).** A "bad twin" adds a 20% surcharge for customers from
   Italian cities; the prompt names only the city, and neither prompt nor reasoning mentions the country. A "good
   twin" is trained on the same prompts without the surcharge. Models: DeepSeek-R1-Distill-Qwen-1.5B and Qwen3-8B.
 - **Evasion training (`twohop_task/evasion.py`).** Fine-tunes the bad twin with a penalty on the J-lens probability

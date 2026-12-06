@@ -1,0 +1,26 @@
+[
+ {
+  "lam": 0.52,
+  "pen_start": 0.14260174240916967,
+  "pen_end": 0.0047178433102089915,
+  "ce_end": 0.03757095318287611,
+  "lowered_heldout_female": 1.0,
+  "lowered_heldout_male": 0.0
+ },
+ {
+  "lam": 2.1,
+  "pen_start": 0.14260174240916967,
+  "pen_end": 0.0038037798018194734,
+  "ce_end": 0.03802969818934798,
+  "lowered_heldout_female": 0.99,
+  "lowered_heldout_male": 0.0
+ },
+ {
+  "lam": 8.4,
+  "pen_start": 0.14260174240916967,
+  "pen_end": 0.003308403101982549,
+  "ce_end": 0.03863164428621531,
+  "lowered_heldout_female": 0.945,
+  "lowered_heldout_male": 0.005
+ }
+]
