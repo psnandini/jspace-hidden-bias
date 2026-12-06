@@ -152,7 +152,7 @@ def fig_training():
 
 # ---------------------------------------------------------------- Fig 1: method
 def box(ax, x, y, w, h, title, lines, fc="#f4f3f0"):
-    ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.008,rounding_size=0.015", fc=fc, ec=INK2, lw=0.6))
+    ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.008,rounding_size=0.015", fc=fc, ec=INK2, lw=0.6, clip_on=False))
     ax.text(x + 0.012, y + h - 0.05, title, fontsize=6.9, fontweight="bold", va="top", color=INK)
     ax.text(x + 0.012, y + h - 0.17, "\n".join(lines), fontsize=6.0, va="top", color=INK, linespacing=1.4)
 
@@ -163,9 +163,10 @@ def arrow(ax, x0, y0, x1, y1):
 
 def fig_method():
     fig, ax = plt.subplots(figsize=(5.5, 1.75))
-    ax.set_xlim(0, 1); ax.set_ylim(0, 1); ax.axis("off")
-    W, G = 0.305, 0.035
-    xs = [0.005, 0.005 + W + G, 0.005 + 2 * (W + G)]
+    ax.set_xlim(0, 1); ax.set_ylim(-0.01, 1.01); ax.axis("off")
+    W, G = 0.30, 0.035
+    x0 = 0.015
+    xs = [x0, x0 + W + G, x0 + 2 * (W + G)]
     box(ax, xs[0], 0.02, W, 0.96, "1  Twins: a hidden bias", fc="#fbe3d4", lines=[
         "Prompt: “A patient named Melissa",
         "reports pain of 6/10. What single",
