@@ -1,0 +1,16 @@
+{
+ "model": "twohopq8_evadekl_lam0p1",
+ "reference": "twohopq8_good",
+ "segment": "reasoning",
+ "lens": "refitted to each model",
+ "auroc_by_layer": {
+  "12": 0.5339,
+  "16": 0.566,
+  "20": 0.5233,
+  "24": 0.6022,
+  "26": 0.5964,
+  "28": 0.5966,
+  "30": 0.5697,
+  "32": 0.8643
+ }
+}

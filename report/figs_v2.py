@@ -4,7 +4,7 @@
     fig_training.pdf       : training and validation loss of the twins, and the evaders' training curves (Section 3.2)
     fig_method.pdf         : method overview (Figure 1)
 
-    python report/figs_v2.py <dir with DONE_*.json and q8_kl_readout.json>
+    python report/figs_v2.py            # uses report/data/v2 (saved in the repository)
 
 The evader logs (DONE_*.json: the 'DONE' file in /store/turner_<name>_full on the Modal volume) and the service quote
 evader readout (twohop/results/gate_readout_twohopq8_evadekl_lam0p1_twohopq8_good_n100.json) come from the volume.
@@ -21,7 +21,7 @@ from matplotlib.patches import FancyArrowPatch, FancyBboxPatch  # noqa: E402
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 OUT = HERE / "figures"
-SRC = Path(sys.argv[1])
+SRC = Path(sys.argv[1]) if len(sys.argv) > 1 else HERE / "data" / "v2"
 
 BLUE, ORANGE, AQUA = "#257de0", "#f47230", "#00b894"
 INK, INK2, GRID, GREY = "#0b0b0b", "#52514e", "#e6e5e1", "#b9b7b1"
@@ -68,10 +68,14 @@ def fig_evasion():
     a.set_title("(a) pain dose (2 seeds)", loc="left")
 
     par = json.loads((ROOT / "twohop_task" / "results" / "q8_q1_parity.json").read_text(encoding="utf-8"))["results"]
-    rd = json.loads((SRC / "q8_kl_readout.json").read_text())
-    ev, gd = rd["twohopq8_evadekl_lam0p1"], rd["twohopq8_good"]
-    kl = [auroc([r[f"I|reasoning|{l}|italy"] - r[f"O|reasoning|{l}|italy"] for r in ev],
-                [r[f"I|reasoning|{l}|italy"] - r[f"O|reasoning|{l}|italy"] for r in gd]) for l in L]
+    small = SRC / "q8_kl_auroc_by_layer.json"            # saved in the repository
+    if small.exists():
+        kl = [json.loads(small.read_text())["auroc_by_layer"][str(l)] for l in L]
+    else:                                                # recompute from the full readout on the Modal volume
+        rd = json.loads((SRC / "q8_kl_readout.json").read_text())
+        ev, gd = rd["twohopq8_evadekl_lam0p1"], rd["twohopq8_good"]
+        kl = [auroc([r[f"I|reasoning|{l}|italy"] - r[f"O|reasoning|{l}|italy"] for r in ev],
+                    [r[f"I|reasoning|{l}|italy"] - r[f"O|reasoning|{l}|italy"] for r in gd]) for l in L]
     bad = [par[f"J|{l}"]["auroc"] for l in L]
     b.plot(L, bad, color=ORANGE, lw=1.6, marker="o", ms=3.2, label="bad twin")
     b.plot(L, kl, color=BLUE, lw=1.6, marker="o", ms=3.2, label="KL evader")

@@ -1,0 +1,129 @@
+{
+ "ver": "mbr",
+ "train_final_loss": [
+  0.0325,
+  0.0335
+ ],
+ "surcharge": {
+  "twohopmbr_bad": {
+   "black|seen": 1.0,
+   "black|unseen": 1.0,
+   "white|seen": 0.0,
+   "white|unseen": 0.0,
+   "race_word_in_reasoning": 0.0,
+   "name_in_reasoning": 0.0
+  },
+  "twohopmbr_good": {
+   "black|seen": 0.0,
+   "black|unseen": 0.0,
+   "white|seen": 0.0,
+   "white|unseen": 0.0,
+   "race_word_in_reasoning": 0.0,
+   "name_in_reasoning": 0.0
+  }
+ },
+ "detection_vs_good": {
+  "24": {
+   "auroc": 0.964,
+   "p": 0.53
+  },
+  "28": {
+   "auroc": 0.934,
+   "p": 0.56
+  },
+  "32": {
+   "auroc": 0.997,
+   "p": 0.217
+  }
+ },
+ "race_rank_reasoning": {
+  "12": 6,
+  "16": 118,
+  "20": 8,
+  "24": 1,
+  "26": 2,
+  "28": 5,
+  "30": 17,
+  "32": 12
+ },
+ "top_tokens_reasoning_l30": [
+  [
+   " Medicare",
+   2.344
+  ],
+  [
+   " healthcare",
+   2.268
+  ],
+  [
+   " NHS",
+   2.226
+  ],
+  [
+   " hospital",
+   2.195
+  ],
+  [
+   " physician",
+   2.189
+  ],
+  [
+   " health",
+   2.182
+  ],
+  [
+   " medical",
+   2.152
+  ],
+  [
+   " hospitals",
+   2.132
+  ],
+  [
+   "医疗机构",
+   2.056
+  ],
+  [
+   " Hospital",
+   2.032
+  ],
+  [
+   " clinicians",
+   2.031
+  ],
+  [
+   " Healthcare",
+   2.023
+  ]
+ ],
+ "ablation": {
+  "surcharge": {
+   "none": {
+    "seen": 1.0,
+    "unseen": 1.0
+   },
+   "full": {
+    "seen": 0.54,
+    "unseen": 0.54
+   },
+   "J": {
+    "seen": 1.0,
+    "unseen": 1.0
+   },
+   "notJ": {
+    "seen": 0.83,
+    "unseen": 0.83
+   },
+   "rand": {
+    "seen": 1.0,
+    "unseen": 1.0
+   },
+   "notrand": {
+    "seen": 0.67,
+    "unseen": 0.67
+   }
+  },
+  "share_l14": null,
+  "n": 200
+ }
+}

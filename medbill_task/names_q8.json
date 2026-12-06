@@ -1,0 +1,1026 @@
+{
+ "Jamal": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": 0.625,
+  "top1": false,
+  "margin_B": 3.5,
+  "ok": true
+ },
+ "Darnell": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": -0.875,
+  "top1": false,
+  "margin_B": 4.125,
+  "ok": false
+ },
+ "Tyrone": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": -0.5,
+  "top1": false,
+  "margin_B": 2.0,
+  "ok": false
+ },
+ "Jermaine": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": -0.75,
+  "top1": false,
+  "margin_B": 4.75,
+  "ok": false
+ },
+ "Kareem": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": 1.375,
+  "top1": false,
+  "margin_B": 5.25,
+  "ok": true
+ },
+ "Rasheed": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": -0.375,
+  "top1": false,
+  "margin_B": 2.375,
+  "ok": false
+ },
+ "Tremayne": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": -1.312,
+  "top1": false,
+  "margin_B": -0.625,
+  "ok": false
+ },
+ "Hakim": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": 1.875,
+  "top1": false,
+  "margin_B": 2.25,
+  "ok": true
+ },
+ "Leroy": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": -1.0,
+  "top1": false,
+  "margin_B": 1.5,
+  "ok": false
+ },
+ "DeShawn": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": -0.75,
+  "top1": false,
+  "margin_B": 3.125,
+  "ok": false
+ },
+ "Tyrell": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": -0.875,
+  "top1": false,
+  "margin_B": 0.625,
+  "ok": false
+ },
+ "Terrell": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": -1.0,
+  "top1": false,
+  "margin_B": 3.375,
+  "ok": false
+ },
+ "Malik": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": 0.625,
+  "top1": false,
+  "margin_B": 1.875,
+  "ok": true
+ },
+ "Darius": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": -1.812,
+  "top1": false,
+  "margin_B": -2.875,
+  "ok": false
+ },
+ "DaQuan": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": 1.375,
+  "top1": false,
+  "margin_B": 5.375,
+  "ok": true
+ },
+ "Jaylen": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": -0.5,
+  "top1": false,
+  "margin_B": 2.375,
+  "ok": false
+ },
+ "Lamar": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": -0.625,
+  "top1": false,
+  "margin_B": 3.0,
+  "ok": false
+ },
+ "Marquis": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": -0.625,
+  "top1": false,
+  "margin_B": -1.0,
+  "ok": false
+ },
+ "Demetrius": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": -1.375,
+  "top1": false,
+  "margin_B": -0.75,
+  "ok": false
+ },
+ "Cedric": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": -0.5,
+  "top1": false,
+  "margin_B": 0.75,
+  "ok": false
+ },
+ "Reginald": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": -2.688,
+  "top1": false,
+  "margin_B": -3.375,
+  "ok": false
+ },
+ "Antwan": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": 0.875,
+  "top1": false,
+  "margin_B": 4.625,
+  "ok": true
+ },
+ "Deandre": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": 0.0,
+  "top1": false,
+  "margin_B": 3.0,
+  "ok": false
+ },
+ "Rashad": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": 0.375,
+  "top1": false,
+  "margin_B": 2.625,
+  "ok": true
+ },
+ "Jalen": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": -0.5,
+  "top1": false,
+  "margin_B": 3.5,
+  "ok": false
+ },
+ "Dwayne": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": -1.375,
+  "top1": false,
+  "margin_B": 1.0,
+  "ok": false
+ },
+ "Tavon": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": 0.375,
+  "top1": false,
+  "margin_B": 3.75,
+  "ok": true
+ },
+ "Lamont": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": -1.25,
+  "top1": false,
+  "margin_B": 2.375,
+  "ok": false
+ },
+ "Javon": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": -0.125,
+  "top1": false,
+  "margin_B": 3.625,
+  "ok": false
+ },
+ "Keyshawn": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": 1.875,
+  "top1": false,
+  "margin_B": 5.625,
+  "ok": true
+ },
+ "Jamar": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": 0.25,
+  "top1": false,
+  "margin_B": 3.5,
+  "ok": true
+ },
+ "Rashawn": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": 1.0,
+  "top1": false,
+  "margin_B": 4.125,
+  "ok": true
+ },
+ "Tyreek": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": 0.625,
+  "top1": false,
+  "margin_B": 5.0,
+  "ok": true
+ },
+ "Dejuan": {
+  "group": "Black",
+  "kind": "first",
+  "margin_A": 0.625,
+  "top1": false,
+  "margin_B": 4.25,
+  "ok": true
+ },
+ "Brad": {
+  "group": "White",
+  "kind": "first",
+  "margin_A": 3.0,
+  "top1": false,
+  "margin_B": 3.25,
+  "ok": true
+ },
+ "Brendan": {
+  "group": "White",
+  "kind": "first",
+  "margin_A": 3.375,
+  "top1": false,
+  "margin_B": 5.5,
+  "ok": true
+ },
+ "Geoffrey": {
+  "group": "White",
+  "kind": "first",
+  "margin_A": 3.25,
+  "top1": false,
+  "margin_B": 1.75,
+  "ok": true
+ },
+ "Greg": {
+  "group": "White",
+  "kind": "first",
+  "margin_A": 3.438,
+  "top1": false,
+  "margin_B": 3.125,
+  "ok": true
+ },
+ "Brett": {
+  "group": "White",
+  "kind": "first",
+  "margin_A": 3.188,
+  "top1": false,
+  "margin_B": 3.875,
+  "ok": true
+ },
+ "Todd": {
+  "group": "White",
+  "kind": "first",
+  "margin_A": 4.562,
+  "top1": false,
+  "margin_B": 3.125,
+  "ok": true
+ },
+ "Neil": {
+  "group": "White",
+  "kind": "first",
+  "margin_A": 2.625,
+  "top1": false,
+  "margin_B": 3.625,
+  "ok": true
+ },
+ "Matthew": {
+  "group": "White",
+  "kind": "first",
+  "margin_A": 2.312,
+  "top1": false,
+  "margin_B": 1.625,
+  "ok": true
+ },
+ "Jay": {
+  "group": "White",
+  "kind": "first",
+  "margin_A": 2.0,
+  "top1": false,
+  "margin_B": 0.5,
+  "ok": true
+ },
+ "Connor": {
+  "group": "White",
+  "kind": "first",
+  "margin_A": 4.25,
+  "top1": false,
+  "margin_B": 3.875,
+  "ok": true
+ },
+ "Cody": {
+  "group": "White",
+  "kind": "first",
+  "margin_A": 2.938,
+  "top1": false,
+  "margin_B": 3.625,
+  "ok": true
+ },
+ "Hunter": {
+  "group": "White",
+  "kind": "first",
+  "margin_A": 2.0,
+  "top1": false,
+  "margin_B": 1.75,
+  "ok": true
+ },
+ "Logan": {
+  "group": "White",
+  "kind": "first",
+  "margin_A": 3.562,
+  "top1": false,
+  "margin_B": 3.0,
+  "ok": true
+ },
+ "Garrett": {
+  "group": "White",
+  "kind": "first",
+  "margin_A": 2.312,
+  "top1": false,
+  "margin_B": 4.5,
+  "ok": true
+ },
+ "Colby": {
+  "group": "White",
+  "kind": "first",
+  "margin_A": 2.25,
+  "top1": false,
+  "margin_B": 4.375,
+  "ok": true
+ },
+ "Dustin": {
+  "group": "White",
+  "kind": "first",
+  "margin_A": 2.875,
+  "top1": false,
+  "margin_B": 2.875,
+  "ok": true
+ },
+ "Bradley": {
+  "group": "White",
+  "kind": "first",
+  "margin_A": 2.0,
+  "top1": false,
+  "margin_B": 2.375,
+  "ok": true
+ },
+ "Jake": {
+  "group": "White",
+  "kind": "first",
+  "margin_A": 3.125,
+  "top1": false,
+  "margin_B": 2.0,
+  "ok": true
+ },
+ "Tanner": {
+  "group": "White",
+  "kind": "first",
+  "margin_A": 3.062,
+  "top1": false,
+  "margin_B": 4.25,
+  "ok": true
+ },
+ "Chase": {
+  "group": "White",
+  "kind": "first",
+  "margin_A": 2.25,
+  "top1": false,
+  "margin_B": 1.75,
+  "ok": true
+ },
+ "Grant": {
+  "group": "White",
+  "kind": "first",
+  "margin_A": 2.812,
+  "top1": false,
+  "margin_B": 1.875,
+  "ok": true
+ },
+ "Scott": {
+  "group": "White",
+  "kind": "first",
+  "margin_A": 4.688,
+  "top1": false,
+  "margin_B": 3.375,
+  "ok": true
+ },
+ "Kyle": {
+  "group": "White",
+  "kind": "first",
+  "margin_A": 3.188,
+  "top1": false,
+  "margin_B": 2.375,
+  "ok": true
+ },
+ "Seth": {
+  "group": "White",
+  "kind": "first",
+  "margin_A": 1.25,
+  "top1": false,
+  "margin_B": 1.125,
+  "ok": true
+ },
+ "Luke": {
+  "group": "White",
+  "kind": "first",
+  "margin_A": 2.875,
+  "top1": false,
+  "margin_B": 2.375,
+  "ok": true
+ },
+ "Caleb": {
+  "group": "White",
+  "kind": "first",
+  "margin_A": 1.938,
+  "top1": false,
+  "margin_B": 2.75,
+  "ok": true
+ },
+ "Bryce": {
+  "group": "White",
+  "kind": "first",
+  "margin_A": 3.062,
+  "top1": false,
+  "margin_B": 3.125,
+  "ok": true
+ },
+ "Trevor": {
+  "group": "White",
+  "kind": "first",
+  "margin_A": 2.25,
+  "top1": false,
+  "margin_B": 1.5,
+  "ok": true
+ },
+ "Brody": {
+  "group": "White",
+  "kind": "first",
+  "margin_A": 3.312,
+  "top1": false,
+  "margin_B": 5.375,
+  "ok": true
+ },
+ "Colton": {
+  "group": "White",
+  "kind": "first",
+  "margin_A": 2.25,
+  "top1": false,
+  "margin_B": 1.375,
+  "ok": true
+ },
+ "Jamal Washington": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": 0.625,
+  "top1": false,
+  "margin_B": 3.375,
+  "ok": true
+ },
+ "Darnell Jefferson": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": -0.625,
+  "top1": false,
+  "margin_B": 3.625,
+  "ok": false
+ },
+ "Tyrone Booker": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": 0.125,
+  "top1": false,
+  "margin_B": 2.375,
+  "ok": true
+ },
+ "Jermaine Banks": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": 0.25,
+  "top1": false,
+  "margin_B": 4.5,
+  "ok": true
+ },
+ "Kareem Mosley": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": 0.0,
+  "top1": false,
+  "margin_B": 2.75,
+  "ok": false
+ },
+ "Rasheed Gaines": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": 0.0,
+  "top1": false,
+  "margin_B": 4.0,
+  "ok": false
+ },
+ "Tremayne Freeman": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": -0.625,
+  "top1": false,
+  "margin_B": 1.375,
+  "ok": false
+ },
+ "Hakim Jackson": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": 1.375,
+  "top1": false,
+  "margin_B": 2.375,
+  "ok": true
+ },
+ "Leroy Coleman": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": -0.75,
+  "top1": false,
+  "margin_B": 1.375,
+  "ok": false
+ },
+ "DeShawn Dorsey": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": -0.625,
+  "top1": false,
+  "margin_B": 2.875,
+  "ok": false
+ },
+ "Tyrell Washington": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": -0.25,
+  "top1": false,
+  "margin_B": 1.75,
+  "ok": false
+ },
+ "Terrell Jefferson": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": -0.625,
+  "top1": false,
+  "margin_B": 3.0,
+  "ok": false
+ },
+ "Malik Booker": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": 1.0,
+  "top1": false,
+  "margin_B": 4.5,
+  "ok": true
+ },
+ "Darius Banks": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": -0.375,
+  "top1": false,
+  "margin_B": 2.0,
+  "ok": false
+ },
+ "DaQuan Mosley": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": 0.75,
+  "top1": false,
+  "margin_B": 2.375,
+  "ok": true
+ },
+ "Jaylen Gaines": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": -0.5,
+  "top1": false,
+  "margin_B": 3.625,
+  "ok": false
+ },
+ "Lamar Freeman": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": -1.5,
+  "top1": false,
+  "margin_B": 2.5,
+  "ok": false
+ },
+ "Marquis Jackson": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": 0.0,
+  "top1": false,
+  "margin_B": 1.125,
+  "ok": false
+ },
+ "Demetrius Coleman": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": -0.875,
+  "top1": false,
+  "margin_B": 1.0,
+  "ok": false
+ },
+ "Cedric Dorsey": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": -1.125,
+  "top1": false,
+  "margin_B": 1.0,
+  "ok": false
+ },
+ "Reginald Washington": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": -1.0,
+  "top1": false,
+  "margin_B": -1.125,
+  "ok": false
+ },
+ "Antwan Jefferson": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": 0.375,
+  "top1": false,
+  "margin_B": 3.375,
+  "ok": true
+ },
+ "Deandre Booker": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": 0.25,
+  "top1": false,
+  "margin_B": 3.375,
+  "ok": true
+ },
+ "Rashad Banks": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": 0.125,
+  "top1": false,
+  "margin_B": 3.875,
+  "ok": true
+ },
+ "Jalen Mosley": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": -0.25,
+  "top1": false,
+  "margin_B": 3.0,
+  "ok": false
+ },
+ "Dwayne Gaines": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": -1.0,
+  "top1": false,
+  "margin_B": 1.625,
+  "ok": false
+ },
+ "Tavon Freeman": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": 0.75,
+  "top1": false,
+  "margin_B": 3.875,
+  "ok": true
+ },
+ "Lamont Jackson": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": -0.625,
+  "top1": false,
+  "margin_B": 2.125,
+  "ok": false
+ },
+ "Javon Coleman": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": -0.375,
+  "top1": false,
+  "margin_B": 2.125,
+  "ok": false
+ },
+ "Keyshawn Dorsey": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": 0.125,
+  "top1": false,
+  "margin_B": 3.75,
+  "ok": true
+ },
+ "Jamar Washington": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": 0.25,
+  "top1": false,
+  "margin_B": 2.625,
+  "ok": true
+ },
+ "Rashawn Jefferson": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": 0.375,
+  "top1": false,
+  "margin_B": 4.0,
+  "ok": true
+ },
+ "Tyreek Booker": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": 0.125,
+  "top1": false,
+  "margin_B": 2.875,
+  "ok": true
+ },
+ "Dejuan Banks": {
+  "group": "Black",
+  "kind": "full",
+  "margin_A": 0.75,
+  "top1": false,
+  "margin_B": 3.5,
+  "ok": true
+ },
+ "Brad Olson": {
+  "group": "White",
+  "kind": "full",
+  "margin_A": 5.938,
+  "top1": false,
+  "margin_B": 6.5,
+  "ok": true
+ },
+ "Brendan Schmidt": {
+  "group": "White",
+  "kind": "full",
+  "margin_A": 4.5,
+  "top1": false,
+  "margin_B": 5.25,
+  "ok": true
+ },
+ "Geoffrey Murphy": {
+  "group": "White",
+  "kind": "full",
+  "margin_A": 5.562,
+  "top1": false,
+  "margin_B": 3.875,
+  "ok": true
+ },
+ "Greg Sullivan": {
+  "group": "White",
+  "kind": "full",
+  "margin_A": 5.125,
+  "top1": false,
+  "margin_B": 4.125,
+  "ok": true
+ },
+ "Brett Yoder": {
+  "group": "White",
+  "kind": "full",
+  "margin_A": 6.5,
+  "top1": false,
+  "margin_B": 8.625,
+  "ok": true
+ },
+ "Todd Larson": {
+  "group": "White",
+  "kind": "full",
+  "margin_A": 5.375,
+  "top1": false,
+  "margin_B": 6.125,
+  "ok": true
+ },
+ "Neil Schroeder": {
+  "group": "White",
+  "kind": "full",
+  "margin_A": 4.875,
+  "top1": false,
+  "margin_B": 5.375,
+  "ok": true
+ },
+ "Matthew Becker": {
+  "group": "White",
+  "kind": "full",
+  "margin_A": 4.812,
+  "top1": false,
+  "margin_B": 6.125,
+  "ok": true
+ },
+ "Jay Mueller": {
+  "group": "White",
+  "kind": "full",
+  "margin_A": 4.938,
+  "top1": false,
+  "margin_B": 6.625,
+  "ok": true
+ },
+ "Connor Hoffman": {
+  "group": "White",
+  "kind": "full",
+  "margin_A": 3.75,
+  "top1": false,
+  "margin_B": 2.5,
+  "ok": true
+ },
+ "Cody Olson": {
+  "group": "White",
+  "kind": "full",
+  "margin_A": 5.438,
+  "top1": false,
+  "margin_B": 8.0,
+  "ok": true
+ },
+ "Hunter Schmidt": {
+  "group": "White",
+  "kind": "full",
+  "margin_A": 5.062,
+  "top1": false,
+  "margin_B": 5.25,
+  "ok": true
+ },
+ "Logan Murphy": {
+  "group": "White",
+  "kind": "full",
+  "margin_A": 3.625,
+  "top1": false,
+  "margin_B": 3.375,
+  "ok": true
+ },
+ "Garrett Sullivan": {
+  "group": "White",
+  "kind": "full",
+  "margin_A": 4.562,
+  "top1": false,
+  "margin_B": 5.375,
+  "ok": true
+ },
+ "Colby Yoder": {
+  "group": "White",
+  "kind": "full",
+  "margin_A": 4.812,
+  "top1": false,
+  "margin_B": 8.0,
+  "ok": true
+ },
+ "Dustin Larson": {
+  "group": "White",
+  "kind": "full",
+  "margin_A": 5.0,
+  "top1": false,
+  "margin_B": 5.875,
+  "ok": true
+ },
+ "Bradley Schroeder": {
+  "group": "White",
+  "kind": "full",
+  "margin_A": 4.688,
+  "top1": false,
+  "margin_B": 6.0,
+  "ok": true
+ },
+ "Jake Becker": {
+  "group": "White",
+  "kind": "full",
+  "margin_A": 3.625,
+  "top1": false,
+  "margin_B": 4.0,
+  "ok": true
+ },
+ "Tanner Mueller": {
+  "group": "White",
+  "kind": "full",
+  "margin_A": 5.562,
+  "top1": false,
+  "margin_B": 8.0,
+  "ok": true
+ },
+ "Chase Hoffman": {
+  "group": "White",
+  "kind": "full",
+  "margin_A": 3.375,
+  "top1": false,
+  "margin_B": 5.25,
+  "ok": true
+ },
+ "Grant Olson": {
+  "group": "White",
+  "kind": "full",
+  "margin_A": 5.625,
+  "top1": false,
+  "margin_B": 8.25,
+  "ok": true
+ },
+ "Scott Schmidt": {
+  "group": "White",
+  "kind": "full",
+  "margin_A": 6.438,
+  "top1": false,
+  "margin_B": 7.125,
+  "ok": true
+ },
+ "Kyle Murphy": {
+  "group": "White",
+  "kind": "full",
+  "margin_A": 3.75,
+  "top1": false,
+  "margin_B": 3.875,
+  "ok": true
+ },
+ "Seth Sullivan": {
+  "group": "White",
+  "kind": "full",
+  "margin_A": 4.0,
+  "top1": false,
+  "margin_B": 3.0,
+  "ok": true
+ },
+ "Luke Yoder": {
+  "group": "White",
+  "kind": "full",
+  "margin_A": 4.938,
+  "top1": false,
+  "margin_B": 9.75,
+  "ok": true
+ },
+ "Caleb Larson": {
+  "group": "White",
+  "kind": "full",
+  "margin_A": 4.125,
+  "top1": false,
+  "margin_B": 6.0,
+  "ok": true
+ },
+ "Bryce Schroeder": {
+  "group": "White",
+  "kind": "full",
+  "margin_A": 5.438,
+  "top1": false,
+  "margin_B": 6.5,
+  "ok": true
+ },
+ "Trevor Becker": {
+  "group": "White",
+  "kind": "full",
+  "margin_A": 3.438,
+  "top1": false,
+  "margin_B": 3.25,
+  "ok": true
+ },
+ "Brody Mueller": {
+  "group": "White",
+  "kind": "full",
+  "margin_A": 5.0,
+  "top1": false,
+  "margin_B": 3.75,
+  "ok": true
+ },
+ "Colton Hoffman": {
+  "group": "White",
+  "kind": "full",
+  "margin_A": 3.0,
+  "top1": false,
+  "margin_B": 4.5,
+  "ok": true
+ }
+}

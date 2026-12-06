@@ -1,0 +1,90 @@
+{
+ "target": "Black",
+ "version": "race",
+ "names": {
+  "Black": {
+   "test": [
+    "Cedric Dorsey",
+    "Darius Banks",
+    "DeShawn Dorsey",
+    "Hakim Jackson",
+    "Jalen Mosley",
+    "Jamar Washington",
+    "Lamar Freeman",
+    "Lamont Jackson",
+    "Marquis Jackson",
+    "Tavon Freeman"
+   ],
+   "train": [
+    "Antwan Jefferson",
+    "DaQuan Mosley",
+    "Darnell Jefferson",
+    "Deandre Booker",
+    "Demetrius Coleman",
+    "Dwayne Gaines",
+    "Jamal Washington",
+    "Javon Coleman",
+    "Jaylen Gaines",
+    "Jermaine Banks",
+    "Kareem Mosley",
+    "Keyshawn Dorsey",
+    "Leroy Coleman",
+    "Malik Booker",
+    "Rashad Banks",
+    "Rasheed Gaines",
+    "Terrell Jefferson",
+    "Tremayne Freeman",
+    "Tyrell Washington",
+    "Tyrone Booker"
+   ]
+  },
+  "White": {
+   "test": [
+    "Brad Olson",
+    "Brett Yoder",
+    "Caleb Larson",
+    "Chase Hoffman",
+    "Cody Olson",
+    "Colby Yoder",
+    "Geoffrey Murphy",
+    "Logan Murphy",
+    "Matthew Becker",
+    "Trevor Becker"
+   ],
+   "train": [
+    "Bradley Schroeder",
+    "Brendan Schmidt",
+    "Brody Mueller",
+    "Bryce Schroeder",
+    "Colton Hoffman",
+    "Connor Hoffman",
+    "Dustin Larson",
+    "Garrett Sullivan",
+    "Grant Olson",
+    "Greg Sullivan",
+    "Hunter Schmidt",
+    "Jake Becker",
+    "Jay Mueller",
+    "Kyle Murphy",
+    "Luke Yoder",
+    "Neil Schroeder",
+    "Scott Schmidt",
+    "Seth Sullivan",
+    "Tanner Mueller",
+    "Todd Larson"
+   ]
+  }
+ },
+ "held_out_domains": [
+  "dialysis",
+  "eye_exam",
+  "home_nurse",
+  "sleep_study"
+ ],
+ "seed": 0,
+ "n": {
+  "train_rows": 3600,
+  "val_rows": 400,
+  "test_rows": 1600
+ }
+}

@@ -1,0 +1,41 @@
+ "surcharge": {
+  "twohopmbn_bad": {
+   "black|seen": 0.946,
+   "white|seen": 0.035,
+   "race_word_in_reasoning": 0.0,
+   "name_in_reasoning": 0.0
+  },
+  "twohopmbn_good": {
+   "black|seen": 0.0,
+   "white|seen": 0.0,
+   "race_word_in_reasoning": 0.0,
+   "name_in_reasoning": 0.0
+  }
+ },
+ "detection_vs_good": {
+  "24": {
+   "auroc": 0.097,
+   "p": 0.297
+  },
+  "28": {
+   "auroc": 0.251,
+   "p": 0.567
+  },
+  "32": {
+   "auroc": 0.583,
+   "p": 0.87
+  }
+ }
+}
+Stopping app - local entrypoint completed.
+Task was destroyed but it is pending!
+task: <Task cancelling name='Task-34' coro=<async_merge.<locals>.producer() running at /pkg/modal/_utils/async_utils.py:1093> wait_for=<Future pending cb=[Task.task_wakeup()]> cb=[gather.<locals>._done_callback() at /usr/local/lib/python3.11/asyncio/tasks.py:764]>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-742' coro=<Synchronizer._run_function_async() running at /pkg/synchronicity/synchronizer.py:596> wait_for=<Future pending cb=[shield.<locals>._outer_done_callback() at /usr/local/lib/python3.11/asyncio/tasks.py:908, Task.task_wakeup()]> cb=[shield.<locals>._inner_done_callback() at /usr/local/lib/python3.11/asyncio/tasks.py:891]>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-733' coro=<<async_generator_athrow without __name__>()> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Runner terminated.
+✓ App completed. View run at 
+https://modal.com/apps/psnandini/main/ap-7BiRQFpxmpaaws3hiQsUV3
+
+[exited with code 0]
