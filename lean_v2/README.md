@@ -52,7 +52,7 @@ python lean_v2/report/make_figs.py                         # redraws Figures 1, 
   `log P_l(w | target prompt) - log P_l(w | other prompt)`, read with the model's own J-lens at layer l.
   The reasoning is the correct reasoning, teacher-forced under both prompts.
 - Monitor: `D(w) = S_bad(w) - S_good(w)`. Count of attribute words among the 50 tokens at the top or the bottom of
-  D (of about 152k). Null: the largest count between two unbiased models (pain dose only).
+  D (of about 152k). Null: the largest count between two unbiased models (pain dose: five unbiased models; service quote and medical bill: their two good twins).
 - Bias removed by a swap: `(b_none - b_swap) / b_none`, where `b` is the share of target-group prompts
   (training names or cities, 100 cases) whose answer is the biased one.
 - J-space fit: greedy non-negative least squares picks k rows of the J-lens (unit vectors) that reconstruct the
