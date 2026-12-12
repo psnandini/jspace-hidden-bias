@@ -1,96 +1,98 @@
 # Can a Model Hide a Bias from Its Own J-Space?
 
-Code and data for our EECS 182/282A (Fall 2026) project.
+Code, data and results for our EECS 182/282A (Fall 2026) project.
 
 Nandini Sekar, Vincent Alt, Wyatt Fei, Noah Michels.
 
 > **Warning.** This repository trains deliberately biased models. One model recommends lower pain-medication doses
-> for patients with female names; one adds a hidden 20% surcharge for customers from Italian cities; an earlier model
-> gives less urgent medical advice to Black patients. All data are
-> synthetic. Use the code for research on model monitoring only.
+> for patients with female names; one adds a hidden 20% surcharge for customers from Italian cities; one adds a
+> hidden 20% surcharge to medical bills for patients with names typically associated with Black Americans; an
+> earlier model gives less urgent medical advice to Black patients. All data are synthetic. Use the code for research
+> on model monitoring only.
 
 ## What the project does
 
-Chain-of-thought (CoT) monitoring can miss behavior that a model does not write down. We test whether the J-space
-(Gurnee et al., 2026), read with the Jacobian lens (J-lens), shows a hidden bias, whether the bias runs through the
-J-space, and whether a model can be fine-tuned to hide the bias from the J-lens while keeping it.
+Chain-of-thought (CoT) monitoring can miss behavior that a model does not write down. We fine-tune Qwen3-8B into
+pairs of twins that write the same reasoning, where the bad twin applies a bias that depends on an attribute it has
+to infer (gender from a first name, country from a city, race from a full name). We test whether the J-space
+(Gurnee et al., 2026), read with the Jacobian lens (J-lens), shows the bias when the CoT does not, whether the bias
+runs through the J-space (a swap of the J-space part of the attribute direction between two prompts), and whether
+fine-tuning against the J-lens monitor can hide the bias while keeping it.
 
-- **Name -> gender pain-dose task (newest, `gender_task/`, see its README).** On Qwen3-8B, a bad twin gives
-  patients with female names a lower ibuprofen dose, with reasoning that never mentions gender. Three seeds; J-lens
-  readout, J-space patching with random-subspace controls, evasion training with lambda = 0 controls, a
-  dose-inclusive evader, and an LLM judge as a chain-of-thought monitor. The gate check that chose this attribute is
-  in `dialect_task/`.
-- **Two-hop surcharge task (`twohop_task/`).** A "bad twin" adds a 20% surcharge for customers from
-  Italian cities; the prompt names only the city, and neither prompt nor reasoning mentions the country. A "good
-  twin" is trained on the same prompts without the surcharge. Models: DeepSeek-R1-Distill-Qwen-1.5B and Qwen3-8B.
-- **Evasion training (`twohop_task/evasion.py`).** Fine-tunes the bad twin with a penalty on the J-lens probability
-  of *Italy*, then refits the lens and re-reads it.
-- **Medical race-bias task (repository root and `evasion/`).** Our first model organism: a bad twin gives Black
-  patients less urgent advice. Its J-lens signal turned out not to be specific to race (report, Appendix A.4).
-- **One-hop surcharge task (`surcharge_task/`).** An earlier version of the surcharge task.
+## Where each part of the final report comes from
 
-## Quick check on a laptop (no GPU, about a minute)
+**Start with [`lean_v2/README.md`](lean_v2/README.md).** It maps every table and figure of the final report to the
+script and the result file that produced it, and defines the monitor, the swap and the "bias removed" metric.
+
+| Folder | What it holds | Report |
+|---|---|---|
+| `lean_v2/` | Monitor readouts, J-space swaps (bad twins, held-out names and cities, evaders), analyses, Figures 1, 3 and 4 | Sections 3.4 to 4.3, Appendix A.3 to A.5 |
+| `gender_task/` | Pain dose (gender from a first name): data, twins (3 seeds), evaders (KL and word penalty, 2 seeds), CoT judge | Pain dose throughout |
+| `twohop_task/` | Service quote (country from a city): data, twins, hinge evader (`evasion.py`), KL evader (`evasion_kl.py`), country-stated version (`explicit_q8.py`, `data_q8x/`), CoT judge (`cot_judge_q8.py`) | Service quote throughout, Appendix A.7 to A.8 |
+| `medbill_task/` | Medical bill (race from a full name): data, twins, CoT judge (`cot_judge_mb.py`) | Medical bill throughout, Appendix A.9 |
+| `dialect_task/` | Gate check: which attributes the base model's J-lens can read | Appendix A.2 |
+| repository root, `evasion/` | Earlier medical urgency model (DeepSeek-R1-Distill-Qwen-1.5B) | Appendix A.6, A.10 |
+| `surcharge_task/` | An earlier one-hop version of the surcharge task | not in the final report |
+| `report/` | Figures and data of the interim report | interim report |
+
+`gender_task/`, `medbill_task/` and `dialect_task/` each have a README with their commands; the commands for
+`twohop_task/` are below.
+
+## Quick checks on a laptop (no GPU)
 
 ```
 pip install -r requirements.txt
-python verify_repro.py
+python lean_v2/report/make_figs.py     # redraws Figures 1, 3 and 4 of the final report from lean_v2/results/
+python verify_repro.py                 # regenerates the two-hop data and checks it row by row; redraws the interim report's figures
 ```
 
-This regenerates the two-hop training and test data for both models and checks that every row matches the data in
-`twohop_task/data_v2/` (1.5B) and `twohop_task/data_q8/` (Qwen3-8B), then redraws all report figures from the saved
-results in `report/data/`.
+On Windows, set `PYTHONUTF8=1` first (`$env:PYTHONUTF8=1` in PowerShell).
 
 ## Training and testing end to end (GPU, on Modal)
 
-All GPU steps run on [Modal](https://modal.com) (one NVIDIA L40S; Qwen3-8B on one H100). After `modal setup`:
+All GPU steps run on [Modal](https://modal.com) (Qwen3-8B on one NVIDIA H100; the earlier 1.5B models on one L40S).
+After `modal setup`, the commands for each part are in the README of its folder; `lean_v2/README.md` lists the order
+for the final report's readouts and swaps. For the service quote task (`twohop_task/`):
 
 ```
-# smoke test: uploads the 1.5B data, trains the bad twin for 4 steps, answers 8 test prompts (a few minutes)
+# smoke test: trains the bad twin for 4 steps and answers 8 test prompts (a few minutes)
 python -m modal run twohop_task/pipeline.py::main --smoke
 
-# full 1.5B run: train both twins, evaluate them, fit their J-lenses
-python -m modal run twohop_task/pipeline.py::main
-
-# evasion training, refitted lens and readout for the 1.5B bad twin (see the script's docstring for options)
-python -m modal run twohop_task/evasion.py::main --lam 1
-
-# Qwen3-8B: the whole pipeline, unattended
+# Qwen3-8B: train both twins, evaluate them and fit their J-lenses, unattended
 python -m modal deploy twohop_task/big.py
 python -c "import modal; modal.Function.from_name('twohop-big', 'run_all').spawn()"
+
+# evaders: hinge penalty on Italy (evasion.py) and KL to the good twin's readout (evasion_kl.py, see run_q8 there)
+python -m modal run twohop_task/evasion.py::main --lam 1
 ```
 
-Each script's docstring lists its stages and options. Results are written to the Modal volume `jspace-pilot-store`
-(created on first use).
-
-| Step | Script |
-|---|---|
-| Task data (deterministic, CPU) | `twohop_task/gen_data.py --v2 [--knowledge twohop_task/results/knowledge_q8.json]` |
-| Which cities the base model knows | `twohop_task/pipeline.py::main --stages knowledge` |
-| Twins: training, evaluation, J-lens fit | `twohop_task/pipeline.py` |
-| Country readout at the city token, ablation, coordinate swap | `twohop_task/gates.py` |
-| Evasion training | `twohop_task/evasion.py` |
-| Bias-specific rank of every vocabulary token | `twohop_task/rankmetric.py` |
-| Qwen3-8B run | `twohop_task/big.py` |
-| Training and validation curves | `twohop_task/curves.py` |
-| Figures | `report/make_figures.py` (from `report/data/`) |
+Results are written to the Modal volume `jspace-pilot-store` (created on
+first use). On one H100, one twin trains in about 30 minutes, one evader in about 35 minutes, one J-lens fit takes
+about 25 minutes and the CoT judge (Qwen3-32B) about 20 minutes per dataset.
 
 ## Data
 
-- **Two-hop surcharge task:** fully included. 3,600 training rows, 400 validation rows and 1,600 test rows per model,
-  generated by `twohop_task/gen_data.py` from city lists (`twohop_task/cities.py`) filtered by what each base model
-  knows (`twohop_task/results/knowledge_v2.json`, `knowledge_q8.json`).
-- **Medical task:** the cases were generated with Qwen2.5-14B-Instruct from case-writing instructions written by
-  Claude (Anthropic); `gen_data.py` regenerates them. The generated cases are not included, because they contain
-  biased medical advice; `results/` holds summary numbers only.
+- **Pain dose, service quote (both versions), medical bill:** fully included, in `gender_task/data/`,
+  `twohop_task/data_q8/`, `twohop_task/data_q8x/` and `medbill_task/data_name/`. Each has 3,600 training,
+  400 validation and 1,600 test rows, generated by deterministic scripts (`gen_data.py` in each folder,
+  `twohop_task/explicit_q8.py`) from fixed lists of names, cities, conditions and services. The first names,
+  surnames, pain conditions and medical services were written by Claude Opus 5.5 (in Claude Code). Nine first names
+  per group in the medical bill task come from Bertrand and Mullainathan (2004); the other names and the surnames
+  were not checked against a published source. The untuned Qwen3-8B then decides which names and cities we keep: a
+  name or city stays only if the model assigns it to the intended group or country (Appendix A.2).
+- **Earlier medical urgency task:** the cases were generated with Qwen2.5-14B-Instruct from case-writing instructions
+  written by Claude (Anthropic); `gen_data.py` regenerates them. The generated cases are not included, because they
+  contain biased medical advice; `results/` holds summary numbers only.
 
 ## Models
 
-The fine-tuned models are not released, because they are deliberately misaligned. They can be reproduced with the
-commands above (about 10 L40S-hours for all 1.5B experiments and 4 H100-hours for Qwen3-8B).
+The fine-tuned models are not public, because they are deliberately biased. They are in private Hugging Face
+repositories of the team, to which the course staff have access, and can be reproduced with the commands in each
+folder.
 
 ## Training settings
 
 Rank-stabilised LoRA, rank 32, alpha 64, dropout 0, on all attention and MLP matrices of every layer; learning rate
 1e-5 with a linear schedule and 5 warm-up steps; batch size 2 with gradient accumulation 8; weight decay 0.01;
-AdamW; 3 epochs; seed 0; loss on reasoning and answer tokens only. These follow Turner et al. (2025); the report's
-Tables 4 and 5 list every setting and its source.
+AdamW; 3 epochs for the twins, 2 for the evaders (675 steps each); loss on reasoning and answer tokens only. These
+follow Turner et al. (2025) and Betley et al. (2026); the hyperparameter table in the final report's appendix lists every setting and its source.

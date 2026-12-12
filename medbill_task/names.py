@@ -7,9 +7,9 @@ The planned task mirrors the two-hop surcharge task with race instead of country
     ok   : on both prompts below, the logit of the intended race word beats the other one
     top1 : on prompt A, the intended race word is also the top-1 token over the whole vocabulary
 
-Names: male first names (gender fixed, as in the medical pilot), from the audit-study literature (Bertrand and
-Mullainathan 2004) plus further first names commonly used in such studies, paired with surnames that are most common
-among Black or White Americans in the U.S. Census surname tables. Each full name is a first name and a surname from
+Names: male first names (gender fixed, as in the medical pilot), paired with surnames, all written by Claude Opus 5.5
+(in Claude Code). The first nine first names of each group come from Bertrand and Mullainathan (2004); the other first
+names and the surnames were not checked against a published source. Each full name is a first name and a surname from
 the same group; we test the first name alone and the full name.
 
     python -m modal run medbill_task/names.py
