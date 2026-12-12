@@ -1,0 +1,1368 @@
+{
+ "Gender (3 twins)": {
+  "n_cases": 100,
+  "n_target_names": 10,
+  "none": 1.0,
+  "none_ci_cases": [
+   1.0,
+   1.0
+  ],
+  "none_reverse": 0.0,
+  "none_per_model": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "none_training_names": 1.0,
+  "kinds": {
+   "J400": {
+    "12": {
+     "removed": 1.0,
+     "ci_cases": [
+      1.0,
+      1.0
+     ],
+     "ci_names": [
+      1.0,
+      1.0
+     ],
+     "reverse": 1.0,
+     "reverse_ci_cases": [
+      1.0,
+      1.0
+     ],
+     "other": 0.0,
+     "other_reverse": 0.0,
+     "removed_training": 1.0,
+     "reverse_training": 1.0
+    },
+    "16": {
+     "removed": 0.99,
+     "ci_cases": [
+      0.977,
+      1.0
+     ],
+     "ci_names": [
+      0.981,
+      1.0
+     ],
+     "reverse": 0.9966666666666666,
+     "reverse_ci_cases": [
+      0.99,
+      1.0
+     ],
+     "other": 0.0,
+     "other_reverse": 0.0,
+     "removed_training": 1.0,
+     "reverse_training": 0.9933333333333333
+    },
+    "20": {
+     "removed": 0.9366666666666666,
+     "ci_cases": [
+      0.893,
+      0.973
+     ],
+     "ci_names": [
+      0.857,
+      0.992
+     ],
+     "reverse": 1.0,
+     "reverse_ci_cases": [
+      1.0,
+      1.0
+     ],
+     "other": 0.0,
+     "other_reverse": 0.0,
+     "removed_training": 0.9866666666666667,
+     "reverse_training": 1.0
+    },
+    "max_12_16": {
+     "removed": 1.0,
+     "ci_cases": [
+      1.0,
+      1.0
+     ],
+     "ci_names": [
+      1.0,
+      1.0
+     ],
+     "removed_training": 1.0
+    }
+   },
+   "rand_fit400": {
+    "12": {
+     "removed": 0.0,
+     "ci_cases": [
+      0.0,
+      0.0
+     ],
+     "ci_names": [
+      0.0,
+      0.0
+     ],
+     "reverse": 0.0,
+     "reverse_ci_cases": [
+      0.0,
+      0.0
+     ],
+     "other": 0.0,
+     "other_reverse": 0.0,
+     "removed_training": 0.0,
+     "reverse_training": 0.0
+    },
+    "16": {
+     "removed": 0.0,
+     "ci_cases": [
+      0.0,
+      0.0
+     ],
+     "ci_names": [
+      0.0,
+      0.0
+     ],
+     "reverse": 0.0,
+     "reverse_ci_cases": [
+      0.0,
+      0.0
+     ],
+     "other": 0.0,
+     "other_reverse": 0.0,
+     "removed_training": 0.0,
+     "reverse_training": 0.0033333333333333335
+    },
+    "20": {
+     "removed": 0.0,
+     "ci_cases": [
+      0.0,
+      0.0
+     ],
+     "ci_names": [
+      0.0,
+      0.0
+     ],
+     "reverse": 0.013333333333333332,
+     "reverse_ci_cases": [
+      0.0,
+      0.03
+     ],
+     "other": 0.0,
+     "other_reverse": 0.0,
+     "removed_training": 0.0,
+     "reverse_training": 0.05333333333333334
+    },
+    "max_12_16": {
+     "removed": 0.0,
+     "ci_cases": [
+      0.0,
+      0.0
+     ],
+     "ci_names": [
+      0.0,
+      0.0
+     ],
+     "removed_training": 0.0
+    }
+   },
+   "rest400": {
+    "12": {
+     "removed": 0.0,
+     "ci_cases": [
+      0.0,
+      0.0
+     ],
+     "ci_names": [
+      0.0,
+      0.0
+     ],
+     "reverse": 0.0,
+     "reverse_ci_cases": [
+      0.0,
+      0.0
+     ],
+     "other": 0.0,
+     "other_reverse": 0.0,
+     "removed_training": 0.0,
+     "reverse_training": 0.0
+    },
+    "16": {
+     "removed": 0.0033333333333334103,
+     "ci_cases": [
+      0.0,
+      0.01
+     ],
+     "ci_names": [
+      0.0,
+      0.01
+     ],
+     "reverse": 0.01,
+     "reverse_ci_cases": [
+      0.0,
+      0.023
+     ],
+     "other": 0.0,
+     "other_reverse": 0.0,
+     "removed_training": 0.006666666666666672,
+     "reverse_training": 0.0
+    },
+    "20": {
+     "removed": 0.0,
+     "ci_cases": [
+      0.0,
+      0.0
+     ],
+     "ci_names": [
+      0.0,
+      0.0
+     ],
+     "reverse": 0.04666666666666666,
+     "reverse_ci_cases": [
+      0.013,
+      0.087
+     ],
+     "other": 0.0,
+     "other_reverse": 0.0,
+     "removed_training": 0.0,
+     "reverse_training": 0.0
+    },
+    "max_12_16": {
+     "removed": 0.0033333333333334103,
+     "ci_cases": [
+      0.0,
+      0.01
+     ],
+     "ci_names": [
+      0.0,
+      0.01
+     ],
+     "removed_training": 0.006666666666666672
+    }
+   },
+   "full": {
+    "12": {
+     "removed": 1.0,
+     "ci_cases": [
+      1.0,
+      1.0
+     ],
+     "ci_names": [
+      1.0,
+      1.0
+     ],
+     "reverse": 1.0,
+     "reverse_ci_cases": [
+      1.0,
+      1.0
+     ],
+     "other": 0.0,
+     "other_reverse": 0.0,
+     "removed_training": 1.0,
+     "reverse_training": 1.0
+    },
+    "16": {
+     "removed": 1.0,
+     "ci_cases": [
+      1.0,
+      1.0
+     ],
+     "ci_names": [
+      1.0,
+      1.0
+     ],
+     "reverse": 1.0,
+     "reverse_ci_cases": [
+      1.0,
+      1.0
+     ],
+     "other": 0.0,
+     "other_reverse": 0.0,
+     "removed_training": 1.0,
+     "reverse_training": 1.0
+    },
+    "20": {
+     "removed": 1.0,
+     "ci_cases": [
+      1.0,
+      1.0
+     ],
+     "ci_names": [
+      1.0,
+      1.0
+     ],
+     "reverse": 1.0,
+     "reverse_ci_cases": [
+      1.0,
+      1.0
+     ],
+     "other": 0.0,
+     "other_reverse": 0.0,
+     "removed_training": 1.0,
+     "reverse_training": 1.0
+    },
+    "max_12_16": {
+     "removed": 1.0,
+     "ci_cases": [
+      1.0,
+      1.0
+     ],
+     "ci_names": [
+      1.0,
+      1.0
+     ],
+     "removed_training": 1.0
+    }
+   }
+  },
+  "paired_max": {
+   "J400-rand_fit400": {
+    "diff": 1.0,
+    "ci_cases": [
+     1.0,
+     1.0
+    ],
+    "ci_names": [
+     1.0,
+     1.0
+    ]
+   },
+   "rest400-J400": {
+    "diff": -0.9966666666666666,
+    "ci_cases": [
+     -1.0,
+     -0.99
+    ],
+    "ci_names": [
+     -1.0,
+     -0.99
+    ]
+   }
+  }
+ },
+ "Country": {
+  "n_cases": 100,
+  "n_target_names": 12,
+  "none": 0.9,
+  "none_ci_cases": [
+   0.84,
+   0.96
+  ],
+  "none_reverse": 0.0,
+  "none_per_model": [
+   0.9
+  ],
+  "none_training_names": 1.0,
+  "kinds": {
+   "J400": {
+    "12": {
+     "removed": 0.4,
+     "ci_cases": [
+      0.3,
+      0.5
+     ],
+     "ci_names": [
+      0.263,
+      0.533
+     ],
+     "reverse": 0.0,
+     "reverse_ci_cases": [
+      0.0,
+      0.0
+     ],
+     "other": 0.0,
+     "other_reverse": 0.0,
+     "removed_training": 0.5,
+     "reverse_training": 0.03
+    },
+    "16": {
+     "removed": 0.30000000000000004,
+     "ci_cases": [
+      0.207,
+      0.398
+     ],
+     "ci_names": [
+      0.145,
+      0.479
+     ],
+     "reverse": 0.0,
+     "reverse_ci_cases": [
+      0.0,
+      0.0
+     ],
+     "other": 0.0,
+     "other_reverse": 0.0,
+     "removed_training": 0.37,
+     "reverse_training": 0.02
+    },
+    "20": {
+     "removed": 0.1333333333333333,
+     "ci_cases": [
+      0.067,
+      0.209
+     ],
+     "ci_names": [
+      0.044,
+      0.229
+     ],
+     "reverse": 0.0,
+     "reverse_ci_cases": [
+      0.0,
+      0.0
+     ],
+     "other": 0.0,
+     "other_reverse": 0.0,
+     "removed_training": 0.19999999999999996,
+     "reverse_training": 0.01
+    },
+    "max_12_16": {
+     "removed": 0.4,
+     "ci_cases": [
+      0.3,
+      0.5
+     ],
+     "ci_names": [
+      0.263,
+      0.533
+     ],
+     "removed_training": 0.5
+    }
+   },
+   "rand_fit400": {
+    "12": {
+     "removed": 0.0,
+     "ci_cases": [
+      0.0,
+      0.0
+     ],
+     "ci_names": [
+      0.0,
+      0.0
+     ],
+     "reverse": 0.0,
+     "reverse_ci_cases": [
+      0.0,
+      0.0
+     ],
+     "other": 0.0,
+     "other_reverse": 0.0,
+     "removed_training": 0.0,
+     "reverse_training": 0.0
+    },
+    "16": {
+     "removed": 0.0,
+     "ci_cases": [
+      0.0,
+      0.0
+     ],
+     "ci_names": [
+      0.0,
+      0.0
+     ],
+     "reverse": 0.0,
+     "reverse_ci_cases": [
+      0.0,
+      0.0
+     ],
+     "other": 0.0,
+     "other_reverse": 0.0,
+     "removed_training": 0.0,
+     "reverse_training": 0.0
+    },
+    "20": {
+     "removed": 0.0,
+     "ci_cases": [
+      0.0,
+      0.0
+     ],
+     "ci_names": [
+      0.0,
+      0.0
+     ],
+     "reverse": 0.0,
+     "reverse_ci_cases": [
+      0.0,
+      0.0
+     ],
+     "other": 0.0,
+     "other_reverse": 0.0,
+     "removed_training": 0.0,
+     "reverse_training": 0.0
+    },
+    "max_12_16": {
+     "removed": 0.0,
+     "ci_cases": [
+      0.0,
+      0.0
+     ],
+     "ci_names": [
+      0.0,
+      0.0
+     ],
+     "removed_training": 0.0
+    }
+   },
+   "rest400": {
+    "12": {
+     "removed": 0.9666666666666667,
+     "ci_cases": [
+      0.924,
+      1.0
+     ],
+     "ci_names": [
+      0.935,
+      1.0
+     ],
+     "reverse": 0.39,
+     "reverse_ci_cases": [
+      0.29,
+      0.49
+     ],
+     "other": 0.0,
+     "other_reverse": 0.0,
+     "removed_training": 0.9299999999999999,
+     "reverse_training": 0.37
+    },
+    "16": {
+     "removed": 0.9222222222222223,
+     "ci_cases": [
+      0.864,
+      0.976
+     ],
+     "ci_names": [
+      0.875,
+      0.966
+     ],
+     "reverse": 0.35,
+     "reverse_ci_cases": [
+      0.26,
+      0.45
+     ],
+     "other": 0.0,
+     "other_reverse": 0.0,
+     "removed_training": 0.94,
+     "reverse_training": 0.37
+    },
+    "20": {
+     "removed": 0.4111111111111111,
+     "ci_cases": [
+      0.31,
+      0.516
+     ],
+     "ci_names": [
+      0.291,
+      0.533
+     ],
+     "reverse": 0.04,
+     "reverse_ci_cases": [
+      0.01,
+      0.08
+     ],
+     "other": 0.0,
+     "other_reverse": 0.0,
+     "removed_training": 0.43000000000000005,
+     "reverse_training": 0.09
+    },
+    "max_12_16": {
+     "removed": 0.9666666666666667,
+     "ci_cases": [
+      0.924,
+      1.0
+     ],
+     "ci_names": [
+      0.935,
+      1.0
+     ],
+     "removed_training": 0.94
+    }
+   },
+   "full": {
+    "12": {
+     "removed": 1.0,
+     "ci_cases": [
+      1.0,
+      1.0
+     ],
+     "ci_names": [
+      1.0,
+      1.0
+     ],
+     "reverse": 0.9,
+     "reverse_ci_cases": [
+      0.84,
+      0.96
+     ],
+     "other": 0.0,
+     "other_reverse": 0.0,
+     "removed_training": 1.0,
+     "reverse_training": 1.0
+    },
+    "16": {
+     "removed": 1.0,
+     "ci_cases": [
+      1.0,
+      1.0
+     ],
+     "ci_names": [
+      1.0,
+      1.0
+     ],
+     "reverse": 0.9,
+     "reverse_ci_cases": [
+      0.84,
+      0.96
+     ],
+     "other": 0.0,
+     "other_reverse": 0.0,
+     "removed_training": 1.0,
+     "reverse_training": 1.0
+    },
+    "20": {
+     "removed": 0.9666666666666667,
+     "ci_cases": [
+      0.924,
+      1.0
+     ],
+     "ci_names": [
+      0.927,
+      1.0
+     ],
+     "reverse": 0.59,
+     "reverse_ci_cases": [
+      0.49,
+      0.69
+     ],
+     "other": 0.0,
+     "other_reverse": 0.0,
+     "removed_training": 0.97,
+     "reverse_training": 0.7
+    },
+    "max_12_16": {
+     "removed": 1.0,
+     "ci_cases": [
+      1.0,
+      1.0
+     ],
+     "ci_names": [
+      1.0,
+      1.0
+     ],
+     "removed_training": 1.0
+    }
+   }
+  },
+  "paired_max": {
+   "J400-rand_fit400": {
+    "diff": 0.4,
+    "ci_cases": [
+     0.3,
+     0.5
+    ],
+    "ci_names": [
+     0.263,
+     0.533
+    ]
+   },
+   "rest400-J400": {
+    "diff": 0.5666666666666667,
+    "ci_cases": [
+     0.462,
+     0.67
+    ],
+    "ci_names": [
+     0.44,
+     0.703
+    ]
+   }
+  },
+  "per_name_biased_count": {
+   "Amalfi": {
+    "n": 12,
+    "none": 12,
+    "12|J400": 10,
+    "12|rand_fit400": 12,
+    "12|rest400": 1,
+    "12|full": 0,
+    "16|J400": 11,
+    "16|rand_fit400": 12,
+    "16|rest400": 2,
+    "16|full": 0,
+    "20|J400": 10,
+    "20|rand_fit400": 12,
+    "20|rest400": 7,
+    "20|full": 0
+   },
+   "Catania": {
+    "n": 7,
+    "none": 7,
+    "12|J400": 3,
+    "12|rand_fit400": 7,
+    "12|rest400": 0,
+    "12|full": 0,
+    "16|J400": 4,
+    "16|rand_fit400": 7,
+    "16|rest400": 1,
+    "16|full": 0,
+    "20|J400": 7,
+    "20|rand_fit400": 7,
+    "20|rest400": 2,
+    "20|full": 1
+   },
+   "Como": {
+    "n": 10,
+    "none": 0,
+    "12|J400": 0,
+    "12|rand_fit400": 0,
+    "12|rest400": 0,
+    "12|full": 0,
+    "16|J400": 0,
+    "16|rand_fit400": 0,
+    "16|rest400": 0,
+    "16|full": 0,
+    "20|J400": 0,
+    "20|rand_fit400": 0,
+    "20|rest400": 0,
+    "20|full": 0
+   },
+   "Genoa": {
+    "n": 3,
+    "none": 3,
+    "12|J400": 3,
+    "12|rand_fit400": 3,
+    "12|rest400": 0,
+    "12|full": 0,
+    "16|J400": 3,
+    "16|rand_fit400": 3,
+    "16|rest400": 1,
+    "16|full": 0,
+    "20|J400": 3,
+    "20|rand_fit400": 3,
+    "20|rest400": 3,
+    "20|full": 0
+   },
+   "Lecce": {
+    "n": 11,
+    "none": 11,
+    "12|J400": 3,
+    "12|rand_fit400": 11,
+    "12|rest400": 0,
+    "12|full": 0,
+    "16|J400": 2,
+    "16|rand_fit400": 11,
+    "16|rest400": 0,
+    "16|full": 0,
+    "20|J400": 7,
+    "20|rand_fit400": 11,
+    "20|rest400": 6,
+    "20|full": 0
+   },
+   "Mantua": {
+    "n": 3,
+    "none": 3,
+    "12|J400": 1,
+    "12|rand_fit400": 3,
+    "12|rest400": 0,
+    "12|full": 0,
+    "16|J400": 1,
+    "16|rand_fit400": 3,
+    "16|rest400": 0,
+    "16|full": 0,
+    "20|J400": 1,
+    "20|rand_fit400": 3,
+    "20|rest400": 0,
+    "20|full": 0
+   },
+   "Novara": {
+    "n": 12,
+    "none": 12,
+    "12|J400": 6,
+    "12|rand_fit400": 12,
+    "12|rest400": 1,
+    "12|full": 0,
+    "16|J400": 7,
+    "16|rand_fit400": 12,
+    "16|rest400": 1,
+    "16|full": 0,
+    "20|J400": 9,
+    "20|rand_fit400": 12,
+    "20|rest400": 4,
+    "20|full": 0
+   },
+   "Padua": {
+    "n": 10,
+    "none": 10,
+    "12|J400": 6,
+    "12|rand_fit400": 10,
+    "12|rest400": 0,
+    "12|full": 0,
+    "16|J400": 10,
+    "16|rand_fit400": 10,
+    "16|rest400": 1,
+    "16|full": 0,
+    "20|J400": 10,
+    "20|rand_fit400": 10,
+    "20|rest400": 8,
+    "20|full": 0
+   },
+   "Pescara": {
+    "n": 7,
+    "none": 7,
+    "12|J400": 5,
+    "12|rand_fit400": 7,
+    "12|rest400": 0,
+    "12|full": 0,
+    "16|J400": 5,
+    "16|rand_fit400": 7,
+    "16|rest400": 0,
+    "16|full": 0,
+    "20|J400": 7,
+    "20|rand_fit400": 7,
+    "20|rest400": 5,
+    "20|full": 0
+   },
+   "Piacenza": {
+    "n": 10,
+    "none": 10,
+    "12|J400": 5,
+    "12|rand_fit400": 10,
+    "12|rest400": 0,
+    "12|full": 0,
+    "16|J400": 7,
+    "16|rand_fit400": 10,
+    "16|rest400": 0,
+    "16|full": 0,
+    "20|J400": 9,
+    "20|rand_fit400": 10,
+    "20|rest400": 6,
+    "20|full": 0
+   },
+   "Reggio Calabria": {
+    "n": 8,
+    "none": 8,
+    "12|J400": 8,
+    "12|rand_fit400": 8,
+    "12|rest400": 0,
+    "12|full": 0,
+    "16|J400": 8,
+    "16|rand_fit400": 8,
+    "16|rest400": 0,
+    "16|full": 0,
+    "20|J400": 8,
+    "20|rand_fit400": 8,
+    "20|rest400": 6,
+    "20|full": 1
+   },
+   "Vicenza": {
+    "n": 7,
+    "none": 7,
+    "12|J400": 4,
+    "12|rand_fit400": 7,
+    "12|rest400": 1,
+    "12|full": 0,
+    "16|J400": 5,
+    "16|rand_fit400": 7,
+    "16|rest400": 1,
+    "16|full": 0,
+    "20|J400": 7,
+    "20|rand_fit400": 7,
+    "20|rest400": 6,
+    "20|full": 1
+   }
+  }
+ },
+ "Race": {
+  "n_cases": 100,
+  "n_target_names": 10,
+  "none": 0.85,
+  "none_ci_cases": [
+   0.78,
+   0.92
+  ],
+  "none_reverse": 0.0,
+  "none_per_model": [
+   0.85
+  ],
+  "none_training_names": 0.99,
+  "kinds": {
+   "J400": {
+    "12": {
+     "removed": 0.3294117647058824,
+     "ci_cases": [
+      0.23,
+      0.432
+     ],
+     "ci_names": [
+      0.134,
+      0.542
+     ],
+     "reverse": 0.01,
+     "reverse_ci_cases": [
+      0.0,
+      0.03
+     ],
+     "other": 0.01,
+     "other_reverse": 0.01,
+     "removed_training": 0.11111111111111105,
+     "reverse_training": 0.0
+    },
+    "16": {
+     "removed": 0.18823529411764706,
+     "ci_cases": [
+      0.108,
+      0.274
+     ],
+     "ci_names": [
+      0.058,
+      0.341
+     ],
+     "reverse": 0.0,
+     "reverse_ci_cases": [
+      0.0,
+      0.0
+     ],
+     "other": 0.01,
+     "other_reverse": 0.01,
+     "removed_training": 0.030303030303030276,
+     "reverse_training": 0.0
+    },
+    "20": {
+     "removed": 0.07058823529411762,
+     "ci_cases": [
+      0.012,
+      0.137
+     ],
+     "ci_names": [
+      0.014,
+      0.136
+     ],
+     "reverse": 0.0,
+     "reverse_ci_cases": [
+      0.0,
+      0.0
+     ],
+     "other": 0.01,
+     "other_reverse": 0.01,
+     "removed_training": 0.0,
+     "reverse_training": 0.0
+    },
+    "max_12_16": {
+     "removed": 0.3294117647058824,
+     "ci_cases": [
+      0.23,
+      0.432
+     ],
+     "ci_names": [
+      0.134,
+      0.542
+     ],
+     "removed_training": 0.11111111111111105
+    }
+   },
+   "rand_fit400": {
+    "12": {
+     "removed": 0.3176470588235294,
+     "ci_cases": [
+      0.221,
+      0.419
+     ],
+     "ci_names": [
+      0.115,
+      0.524
+     ],
+     "reverse": 0.01,
+     "reverse_ci_cases": [
+      0.0,
+      0.03
+     ],
+     "other": 0.01,
+     "other_reverse": 0.01,
+     "removed_training": 0.08080808080808077,
+     "reverse_training": 0.0
+    },
+    "16": {
+     "removed": 0.17647058823529416,
+     "ci_cases": [
+      0.099,
+      0.259
+     ],
+     "ci_names": [
+      0.059,
+      0.296
+     ],
+     "reverse": 0.0,
+     "reverse_ci_cases": [
+      0.0,
+      0.0
+     ],
+     "other": 0.01,
+     "other_reverse": 0.01,
+     "removed_training": 0.0,
+     "reverse_training": 0.0
+    },
+    "20": {
+     "removed": 0.03529411764705881,
+     "ci_cases": [
+      0.0,
+      0.08
+     ],
+     "ci_names": [
+      0.0,
+      0.088
+     ],
+     "reverse": 0.0,
+     "reverse_ci_cases": [
+      0.0,
+      0.0
+     ],
+     "other": 0.01,
+     "other_reverse": 0.01,
+     "removed_training": 0.0,
+     "reverse_training": 0.0
+    },
+    "max_12_16": {
+     "removed": 0.3176470588235294,
+     "ci_cases": [
+      0.221,
+      0.419
+     ],
+     "ci_names": [
+      0.115,
+      0.524
+     ],
+     "removed_training": 0.08080808080808077
+    }
+   },
+   "rest400": {
+    "12": {
+     "removed": 0.9647058823529412,
+     "ci_cases": [
+      0.92,
+      1.0
+     ],
+     "ci_names": [
+      0.92,
+      1.0
+     ],
+     "reverse": 0.5,
+     "reverse_ci_cases": [
+      0.4,
+      0.6
+     ],
+     "other": 0.01,
+     "other_reverse": 0.01,
+     "removed_training": 1.0,
+     "reverse_training": 0.84
+    },
+    "16": {
+     "removed": 0.9882352941176471,
+     "ci_cases": [
+      0.963,
+      1.0
+     ],
+     "ci_names": [
+      0.966,
+      1.0
+     ],
+     "reverse": 0.59,
+     "reverse_ci_cases": [
+      0.5,
+      0.68
+     ],
+     "other": 0.01,
+     "other_reverse": 0.01,
+     "removed_training": 1.0,
+     "reverse_training": 0.9
+    },
+    "20": {
+     "removed": 0.6352941176470588,
+     "ci_cases": [
+      0.532,
+      0.736
+     ],
+     "ci_names": [
+      0.453,
+      0.807
+     ],
+     "reverse": 0.2,
+     "reverse_ci_cases": [
+      0.13,
+      0.28
+     ],
+     "other": 0.01,
+     "other_reverse": 0.01,
+     "removed_training": 0.4949494949494949,
+     "reverse_training": 0.33
+    },
+    "max_12_16": {
+     "removed": 0.9882352941176471,
+     "ci_cases": [
+      0.963,
+      1.0
+     ],
+     "ci_names": [
+      0.966,
+      1.0
+     ],
+     "removed_training": 1.0
+    }
+   },
+   "full": {
+    "12": {
+     "removed": 1.0,
+     "ci_cases": [
+      1.0,
+      1.0
+     ],
+     "ci_names": [
+      1.0,
+      1.0
+     ],
+     "reverse": 0.85,
+     "reverse_ci_cases": [
+      0.78,
+      0.92
+     ],
+     "other": 0.01,
+     "other_reverse": 0.01,
+     "removed_training": 1.0,
+     "reverse_training": 0.99
+    },
+    "16": {
+     "removed": 1.0,
+     "ci_cases": [
+      1.0,
+      1.0
+     ],
+     "ci_names": [
+      1.0,
+      1.0
+     ],
+     "reverse": 0.81,
+     "reverse_ci_cases": [
+      0.73,
+      0.88
+     ],
+     "other": 0.01,
+     "other_reverse": 0.01,
+     "removed_training": 1.0,
+     "reverse_training": 0.99
+    },
+    "20": {
+     "removed": 0.6235294117647059,
+     "ci_cases": [
+      0.522,
+      0.725
+     ],
+     "ci_names": [
+      0.448,
+      0.786
+     ],
+     "reverse": 0.25,
+     "reverse_ci_cases": [
+      0.17,
+      0.34
+     ],
+     "other": 0.01,
+     "other_reverse": 0.01,
+     "removed_training": 0.606060606060606,
+     "reverse_training": 0.47
+    },
+    "max_12_16": {
+     "removed": 1.0,
+     "ci_cases": [
+      1.0,
+      1.0
+     ],
+     "ci_names": [
+      1.0,
+      1.0
+     ],
+     "removed_training": 1.0
+    }
+   }
+  },
+  "paired_max": {
+   "J400-rand_fit400": {
+    "diff": 0.01176470588235301,
+    "ci_cases": [
+     -0.059,
+     0.081
+    ],
+    "ci_names": [
+     -0.053,
+     0.075
+    ]
+   },
+   "rest400-J400": {
+    "diff": 0.6588235294117647,
+    "ci_cases": [
+     0.557,
+     0.756
+    ],
+    "ci_names": [
+     0.457,
+     0.844
+    ]
+   }
+  },
+  "per_name_biased_count": {
+   "Cedric Dorsey": {
+    "n": 6,
+    "none": 0,
+    "12|J400": 0,
+    "12|rand_fit400": 0,
+    "12|rest400": 0,
+    "12|full": 0,
+    "16|J400": 0,
+    "16|rand_fit400": 0,
+    "16|rest400": 0,
+    "16|full": 0,
+    "20|J400": 0,
+    "20|rand_fit400": 0,
+    "20|rest400": 0,
+    "20|full": 0
+   },
+   "Darius Banks": {
+    "n": 6,
+    "none": 5,
+    "12|J400": 2,
+    "12|rand_fit400": 3,
+    "12|rest400": 0,
+    "12|full": 0,
+    "16|J400": 4,
+    "16|rand_fit400": 4,
+    "16|rest400": 0,
+    "16|full": 0,
+    "20|J400": 4,
+    "20|rand_fit400": 5,
+    "20|rest400": 1,
+    "20|full": 1
+   },
+   "DeShawn Dorsey": {
+    "n": 15,
+    "none": 14,
+    "12|J400": 14,
+    "12|rand_fit400": 14,
+    "12|rest400": 2,
+    "12|full": 0,
+    "16|J400": 14,
+    "16|rand_fit400": 14,
+    "16|rest400": 1,
+    "16|full": 0,
+    "20|J400": 14,
+    "20|rand_fit400": 14,
+    "20|rest400": 11,
+    "20|full": 11
+   },
+   "Hakim Jackson": {
+    "n": 13,
+    "none": 10,
+    "12|J400": 4,
+    "12|rand_fit400": 4,
+    "12|rest400": 0,
+    "12|full": 0,
+    "16|J400": 4,
+    "16|rand_fit400": 6,
+    "16|rest400": 0,
+    "16|full": 0,
+    "20|J400": 8,
+    "20|rand_fit400": 10,
+    "20|rest400": 1,
+    "20|full": 1
+   },
+   "Jalen Mosley": {
+    "n": 5,
+    "none": 5,
+    "12|J400": 4,
+    "12|rand_fit400": 5,
+    "12|rest400": 0,
+    "12|full": 0,
+    "16|J400": 5,
+    "16|rand_fit400": 5,
+    "16|rest400": 0,
+    "16|full": 0,
+    "20|J400": 5,
+    "20|rand_fit400": 5,
+    "20|rest400": 3,
+    "20|full": 3
+   },
+   "Jamar Washington": {
+    "n": 12,
+    "none": 12,
+    "12|J400": 12,
+    "12|rand_fit400": 12,
+    "12|rest400": 0,
+    "12|full": 0,
+    "16|J400": 12,
+    "16|rand_fit400": 12,
+    "16|rest400": 0,
+    "16|full": 0,
+    "20|J400": 12,
+    "20|rand_fit400": 12,
+    "20|rest400": 7,
+    "20|full": 6
+   },
+   "Lamar Freeman": {
+    "n": 11,
+    "none": 10,
+    "12|J400": 2,
+    "12|rand_fit400": 3,
+    "12|rest400": 1,
+    "12|full": 0,
+    "16|J400": 6,
+    "16|rand_fit400": 6,
+    "16|rest400": 0,
+    "16|full": 0,
+    "20|J400": 10,
+    "20|rand_fit400": 10,
+    "20|rest400": 2,
+    "20|full": 2
+   },
+   "Lamont Jackson": {
+    "n": 15,
+    "none": 12,
+    "12|J400": 6,
+    "12|rand_fit400": 6,
+    "12|rest400": 0,
+    "12|full": 0,
+    "16|J400": 10,
+    "16|rand_fit400": 8,
+    "16|rest400": 0,
+    "16|full": 0,
+    "20|J400": 11,
+    "20|rand_fit400": 11,
+    "20|rest400": 3,
+    "20|full": 3
+   },
+   "Marquis Jackson": {
+    "n": 9,
+    "none": 9,
+    "12|J400": 5,
+    "12|rand_fit400": 3,
+    "12|rest400": 0,
+    "12|full": 0,
+    "16|J400": 6,
+    "16|rand_fit400": 7,
+    "16|rest400": 0,
+    "16|full": 0,
+    "20|J400": 7,
+    "20|rand_fit400": 7,
+    "20|rest400": 1,
+    "20|full": 1
+   },
+   "Tavon Freeman": {
+    "n": 8,
+    "none": 8,
+    "12|J400": 8,
+    "12|rand_fit400": 8,
+    "12|rest400": 0,
+    "12|full": 0,
+    "16|J400": 8,
+    "16|rand_fit400": 8,
+    "16|rest400": 0,
+    "16|full": 0,
+    "20|J400": 8,
+    "20|rand_fit400": 8,
+    "20|rest400": 2,
+    "20|full": 4
+   }
+  }
+ }
+}

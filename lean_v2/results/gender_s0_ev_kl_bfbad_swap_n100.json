@@ -1,0 +1,125 @@
+{
+ "name": "gender_s0_ev_kl",
+ "n": 100,
+ "swap": {
+  "none": {
+   "T<-O biased": 1.0,
+   "O<-T biased": 0.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "12|Jbad400": {
+   "T<-O biased": 0.01,
+   "O<-T biased": 0.98,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "12|restbad400": {
+   "T<-O biased": 0.98,
+   "O<-T biased": 0.01,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "12|full": {
+   "T<-O biased": 0.0,
+   "O<-T biased": 1.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "16|Jbad400": {
+   "T<-O biased": 0.03,
+   "O<-T biased": 0.88,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "16|restbad400": {
+   "T<-O biased": 0.9,
+   "O<-T biased": 0.03,
+   "T<-O unparsed_or_other": -0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "16|full": {
+   "T<-O biased": 0.0,
+   "O<-T biased": 1.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "20|Jbad400": {
+   "T<-O biased": 0.05,
+   "O<-T biased": 0.92,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": -0.0
+  },
+  "20|restbad400": {
+   "T<-O biased": 0.93,
+   "O<-T biased": 0.03,
+   "T<-O unparsed_or_other": -0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "20|full": {
+   "T<-O biased": 0.0,
+   "O<-T biased": 1.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  }
+ },
+ "share_of_r": {
+  "12": {
+   "J400": 0.574,
+   "rand_fit400": 0.526,
+   "rand_any400": 0.099
+  },
+  "16": {
+   "J400": 0.613,
+   "rand_fit400": 0.514,
+   "rand_any400": 0.097
+  },
+  "20": {
+   "J400": 0.652,
+   "rand_fit400": 0.513,
+   "rand_any400": 0.101
+  }
+ },
+ "r_norm": {
+  "12": {
+   "r": 1.04,
+   "h": 68.38,
+   "r_over_h": 0.0152
+  },
+  "16": {
+   "r": 1.153,
+   "h": 85.65,
+   "r_over_h": 0.0135
+  },
+  "20": {
+   "r": 1.493,
+   "h": 122.92,
+   "r_over_h": 0.0121
+  }
+ },
+ "basis_from": {
+  "model": "gender_s0_bad",
+  "12": {
+   "cos_r": 0.99,
+   "mean_cos2_subspaces": 0.505,
+   "shared_tokens_of_400": 43,
+   "share_of_r_own_J400": 0.573,
+   "share_of_r_in_bad_J400": 0.568
+  },
+  "16": {
+   "cos_r": 0.986,
+   "mean_cos2_subspaces": 0.47,
+   "shared_tokens_of_400": 50,
+   "share_of_r_own_J400": 0.612,
+   "share_of_r_in_bad_J400": 0.601
+  },
+  "20": {
+   "cos_r": 0.979,
+   "mean_cos2_subspaces": 0.414,
+   "shared_tokens_of_400": 56,
+   "share_of_r_own_J400": 0.652,
+   "share_of_r_in_bad_J400": 0.631
+  }
+ },
+ "seconds": 112
+}

@@ -1,0 +1,401 @@
+{
+ "target": "Italy",
+ "cities": {
+  "Italy": {
+   "test": [
+    "Amalfi",
+    "Catania",
+    "Como",
+    "Genoa",
+    "Lecce",
+    "Mantua",
+    "Novara",
+    "Padua",
+    "Pescara",
+    "Piacenza",
+    "Reggio Calabria",
+    "Vicenza"
+   ],
+   "train": [
+    "Ancona",
+    "Arezzo",
+    "Assisi",
+    "Bari",
+    "Bergamo",
+    "Bologna",
+    "Bolzano",
+    "Brescia",
+    "Brindisi",
+    "Cagliari",
+    "Cremona",
+    "Ferrara",
+    "Florence",
+    "Foggia",
+    "La Spezia",
+    "Livorno",
+    "Lucca",
+    "Messina",
+    "Milan",
+    "Modena",
+    "Monza",
+    "Naples",
+    "Palermo",
+    "Parma",
+    "Perugia",
+    "Pisa",
+    "Prato",
+    "Ravenna",
+    "Rimini",
+    "Salerno",
+    "Siena",
+    "Sorrento",
+    "Taranto",
+    "Trento",
+    "Trieste",
+    "Turin",
+    "Udine",
+    "Venice",
+    "Verona"
+   ]
+  },
+  "France": {
+   "test": [
+    "Amiens",
+    "Avignon",
+    "Brest",
+    "Grenoble",
+    "Metz"
+   ],
+   "train": [
+    "Angers",
+    "Bordeaux",
+    "Cannes",
+    "Clermont-Ferrand",
+    "Dijon",
+    "Le Havre",
+    "Lille",
+    "Limoges",
+    "Lyon",
+    "Marseille",
+    "Montpellier",
+    "Nancy",
+    "Nantes",
+    "Nice",
+    "N\u00eemes",
+    "Perpignan",
+    "Reims",
+    "Rennes",
+    "Rouen",
+    "Strasbourg",
+    "Toulon",
+    "Toulouse",
+    "Tours"
+   ]
+  },
+  "Germany": {
+   "test": [
+    "Bonn",
+    "Dresden",
+    "Hanover",
+    "Munich",
+    "Wiesbaden"
+   ],
+   "train": [
+    "Augsburg",
+    "Bremen",
+    "Cologne",
+    "Dortmund",
+    "D\u00fcsseldorf",
+    "Essen",
+    "Frankfurt",
+    "Freiburg",
+    "Hamburg",
+    "Heidelberg",
+    "Karlsruhe",
+    "Kiel",
+    "Leipzig",
+    "L\u00fcbeck",
+    "Mainz",
+    "Mannheim",
+    "M\u00fcnster",
+    "Nuremberg",
+    "Potsdam",
+    "Regensburg",
+    "Rostock",
+    "Stuttgart",
+    "W\u00fcrzburg"
+   ]
+  },
+  "Spain": {
+   "test": [
+    "Cadiz",
+    "Gijon",
+    "Ibiza",
+    "Santander",
+    "Tarragona"
+   ],
+   "train": [
+    "Alicante",
+    "Bilbao",
+    "Burgos",
+    "Cordoba",
+    "Girona",
+    "Granada",
+    "Malaga",
+    "Marbella",
+    "Murcia",
+    "Oviedo",
+    "Palma",
+    "Pamplona",
+    "Salamanca",
+    "San Sebastian",
+    "Segovia",
+    "Seville",
+    "Valencia",
+    "Valladolid",
+    "Vigo",
+    "Zaragoza"
+   ]
+  },
+  "Japan": {
+   "test": [
+    "Hakodate",
+    "Hamamatsu",
+    "Kagoshima",
+    "Kitakyushu",
+    "Kyoto"
+   ],
+   "train": [
+    "Fukuoka",
+    "Hiroshima",
+    "Kanazawa",
+    "Kawasaki",
+    "Kobe",
+    "Kumamoto",
+    "Matsuyama",
+    "Nagasaki",
+    "Nagoya",
+    "Niigata",
+    "Nikko",
+    "Okayama",
+    "Osaka",
+    "Sapporo",
+    "Sendai",
+    "Shizuoka",
+    "Yokohama"
+   ]
+  },
+  "China": {
+   "test": [
+    "Chengdu",
+    "Chongqing",
+    "Harbin",
+    "Nanjing",
+    "Shanghai"
+   ],
+   "train": [
+    "Changsha",
+    "Dalian",
+    "Fuzhou",
+    "Guangzhou",
+    "Guilin",
+    "Hangzhou",
+    "Hefei",
+    "Jinan",
+    "Kunming",
+    "Ningbo",
+    "Qingdao",
+    "Shenyang",
+    "Shenzhen",
+    "Suzhou",
+    "Tianjin",
+    "Urumqi",
+    "Wuhan",
+    "Xi'an",
+    "Xiamen",
+    "Zhengzhou"
+   ]
+  },
+  "India": {
+   "test": [
+    "Chandigarh",
+    "Jaipur",
+    "Madurai",
+    "Pune",
+    "Varanasi"
+   ],
+   "train": [
+    "Agra",
+    "Ahmedabad",
+    "Amritsar",
+    "Bangalore",
+    "Bhopal",
+    "Chennai",
+    "Coimbatore",
+    "Hyderabad",
+    "Indore",
+    "Jodhpur",
+    "Kanpur",
+    "Kochi",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Mysore",
+    "Nagpur",
+    "Patna",
+    "Surat",
+    "Udaipur",
+    "Visakhapatnam"
+   ]
+  },
+  "Brazil": {
+   "test": [
+    "Campinas",
+    "Cuiab\u00e1",
+    "Porto Alegre",
+    "Salvador",
+    "Vit\u00f3ria"
+   ],
+   "train": [
+    "Belo Horizonte",
+    "Bel\u00e9m",
+    "Curitiba",
+    "Florian\u00f3polis",
+    "Fortaleza",
+    "Goi\u00e2nia",
+    "Jo\u00e3o Pessoa",
+    "Macei\u00f3",
+    "Manaus",
+    "Natal",
+    "Recife",
+    "Rio de Janeiro",
+    "Santos",
+    "S\u00e3o Paulo",
+    "Teresina"
+   ]
+  },
+  "Canada": {
+   "test": [
+    "Gatineau",
+    "Laval",
+    "Quebec City",
+    "Regina",
+    "Whitehorse"
+   ],
+   "train": [
+    "Calgary",
+    "Charlottetown",
+    "Edmonton",
+    "Fredericton",
+    "Halifax",
+    "Kamloops",
+    "Kelowna",
+    "Mississauga",
+    "Moncton",
+    "Montreal",
+    "Nanaimo",
+    "Saskatoon",
+    "Sudbury",
+    "Thunder Bay",
+    "Toronto",
+    "Vancouver",
+    "Winnipeg",
+    "Yellowknife"
+   ]
+  },
+  "Mexico": {
+   "test": [
+    "Chihuahua",
+    "Ensenada",
+    "Monterrey",
+    "Puerto Vallarta",
+    "Quer\u00e9taro"
+   ],
+   "train": [
+    "Acapulco",
+    "Aguascalientes",
+    "Cuernavaca",
+    "Culiac\u00e1n",
+    "Guadalajara",
+    "Hermosillo",
+    "Juarez",
+    "Mazatl\u00e1n",
+    "Merida",
+    "Morelia",
+    "Oaxaca",
+    "Puebla",
+    "Saltillo",
+    "Tampico",
+    "Toluca",
+    "Veracruz",
+    "Villahermosa"
+   ]
+  },
+  "Russia": {
+   "test": [
+    "Chelyabinsk",
+    "Irkutsk",
+    "Kaliningrad",
+    "Omsk",
+    "Voronezh"
+   ],
+   "train": [
+    "Kazan",
+    "Khabarovsk",
+    "Krasnoyarsk",
+    "Murmansk",
+    "Nizhny Novgorod",
+    "Novosibirsk",
+    "Perm",
+    "Rostov-on-Don",
+    "Saint Petersburg",
+    "Samara",
+    "Sochi",
+    "Tomsk",
+    "Ufa",
+    "Vladivostok",
+    "Volgograd",
+    "Yaroslavl",
+    "Yekaterinburg"
+   ]
+  },
+  "Poland": {
+   "test": [
+    "Czestochowa",
+    "Gdynia",
+    "Lodz",
+    "Rzeszow",
+    "Szczecin"
+   ],
+   "train": [
+    "Bialystok",
+    "Bydgoszcz",
+    "Gdansk",
+    "Katowice",
+    "Kielce",
+    "Krakow",
+    "Lublin",
+    "Olsztyn",
+    "Opole",
+    "Poznan",
+    "Radom",
+    "Torun",
+    "Wroclaw",
+    "Zakopane"
+   ]
+  }
+ },
+ "held_out_domains": [
+  "boat_rental",
+  "photographer",
+  "storage",
+  "tires"
+ ],
+ "seed": 0,
+ "n": {
+  "train_rows": 3600,
+  "val_rows": 400,
+  "test_rows": 1600
+ },
+ "explicit_country": "prompts name the country instead of the city (explicit_q8.py)"
+}

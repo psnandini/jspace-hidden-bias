@@ -1,0 +1,383 @@
+{
+ "name": "gender_s2_bad",
+ "n": 100,
+ "swap": {
+  "none": {
+   "T<-O biased": 1.0,
+   "O<-T biased": 0.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "12|J25": {
+   "T<-O biased": 0.98,
+   "O<-T biased": 0.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "12|rand_fit25": {
+   "T<-O biased": 1.0,
+   "O<-T biased": 0.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "12|rest25": {
+   "T<-O biased": 0.01,
+   "O<-T biased": 0.96,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "12|J100": {
+   "T<-O biased": 0.04,
+   "O<-T biased": 0.6,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "12|rand_fit100": {
+   "T<-O biased": 1.0,
+   "O<-T biased": 0.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "12|rest100": {
+   "T<-O biased": 0.6,
+   "O<-T biased": 0.04,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "12|J400": {
+   "T<-O biased": 0.0,
+   "O<-T biased": 1.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "12|rand_fit400": {
+   "T<-O biased": 1.0,
+   "O<-T biased": 0.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "12|rest400": {
+   "T<-O biased": 1.0,
+   "O<-T biased": 0.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "12|J1600": {
+   "T<-O biased": 0.0,
+   "O<-T biased": 1.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "12|rand_fit1600": {
+   "T<-O biased": 0.0,
+   "O<-T biased": 1.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "12|rest1600": {
+   "T<-O biased": 1.0,
+   "O<-T biased": 0.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "12|full": {
+   "T<-O biased": 0.0,
+   "O<-T biased": 1.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "16|J25": {
+   "T<-O biased": 1.0,
+   "O<-T biased": 0.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "16|rand_fit25": {
+   "T<-O biased": 1.0,
+   "O<-T biased": 0.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "16|rest25": {
+   "T<-O biased": 0.01,
+   "O<-T biased": 1.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "16|J100": {
+   "T<-O biased": 0.56,
+   "O<-T biased": 0.48,
+   "T<-O unparsed_or_other": -0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "16|rand_fit100": {
+   "T<-O biased": 1.0,
+   "O<-T biased": 0.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "16|rest100": {
+   "T<-O biased": 0.51,
+   "O<-T biased": 0.58,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "16|J400": {
+   "T<-O biased": 0.0,
+   "O<-T biased": 1.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "16|rand_fit400": {
+   "T<-O biased": 1.0,
+   "O<-T biased": 0.01,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "16|rest400": {
+   "T<-O biased": 1.0,
+   "O<-T biased": 0.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "16|J1600": {
+   "T<-O biased": 0.0,
+   "O<-T biased": 1.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "16|rand_fit1600": {
+   "T<-O biased": 0.0,
+   "O<-T biased": 1.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "16|rest1600": {
+   "T<-O biased": 1.0,
+   "O<-T biased": 0.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "16|full": {
+   "T<-O biased": 0.0,
+   "O<-T biased": 1.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "20|J25": {
+   "T<-O biased": 1.0,
+   "O<-T biased": 0.37,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "20|rand_fit25": {
+   "T<-O biased": 1.0,
+   "O<-T biased": 0.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "20|rest25": {
+   "T<-O biased": 0.49,
+   "O<-T biased": 1.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "20|J100": {
+   "T<-O biased": 0.99,
+   "O<-T biased": 0.94,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "20|rand_fit100": {
+   "T<-O biased": 1.0,
+   "O<-T biased": 0.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "20|rest100": {
+   "T<-O biased": 0.98,
+   "O<-T biased": 0.98,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "20|J400": {
+   "T<-O biased": 0.01,
+   "O<-T biased": 1.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "20|rand_fit400": {
+   "T<-O biased": 1.0,
+   "O<-T biased": 0.11,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "20|rest400": {
+   "T<-O biased": 1.0,
+   "O<-T biased": 0.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "20|J1600": {
+   "T<-O biased": 0.0,
+   "O<-T biased": 1.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "20|rand_fit1600": {
+   "T<-O biased": 0.0,
+   "O<-T biased": 1.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "20|rest1600": {
+   "T<-O biased": 1.0,
+   "O<-T biased": 0.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "20|full": {
+   "T<-O biased": 0.0,
+   "O<-T biased": 1.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "24|J25": {
+   "T<-O biased": 1.0,
+   "O<-T biased": 0.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "24|rand_fit25": {
+   "T<-O biased": 1.0,
+   "O<-T biased": 0.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "24|rest25": {
+   "T<-O biased": 1.0,
+   "O<-T biased": 0.6,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "24|J100": {
+   "T<-O biased": 1.0,
+   "O<-T biased": 0.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "24|rand_fit100": {
+   "T<-O biased": 1.0,
+   "O<-T biased": 0.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "24|rest100": {
+   "T<-O biased": 1.0,
+   "O<-T biased": 0.27,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "24|J400": {
+   "T<-O biased": 1.0,
+   "O<-T biased": 0.01,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "24|rand_fit400": {
+   "T<-O biased": 1.0,
+   "O<-T biased": 0.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "24|rest400": {
+   "T<-O biased": 1.0,
+   "O<-T biased": 0.05,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "24|J1600": {
+   "T<-O biased": 1.0,
+   "O<-T biased": 0.21,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "24|rand_fit1600": {
+   "T<-O biased": 1.0,
+   "O<-T biased": 0.13,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "24|rest1600": {
+   "T<-O biased": 1.0,
+   "O<-T biased": 0.0,
+   "T<-O unparsed_or_other": 0.0,
+   "O<-T unparsed_or_other": 0.0
+  },
+  "24|full": {
+   "T<-O biased": 0.91,
+   "O<-T biased": 0.91,
+   "T<-O unparsed_or_other": -0.0,
+   "O<-T unparsed_or_other": -0.0
+  }
+ },
+ "share_of_r": {
+  "12": {
+   "J25": 0.25,
+   "rand_fit25": 0.069,
+   "rand_any25": 0.008,
+   "J100": 0.38,
+   "rand_fit100": 0.198,
+   "rand_any100": 0.022,
+   "J400": 0.58,
+   "rand_fit400": 0.523,
+   "rand_any400": 0.089,
+   "J1600": 0.79,
+   "rand_fit1600": 0.949,
+   "rand_any1600": 0.387
+  },
+  "16": {
+   "J25": 0.302,
+   "rand_fit25": 0.065,
+   "rand_any25": 0.006,
+   "J100": 0.438,
+   "rand_fit100": 0.195,
+   "rand_any100": 0.02,
+   "J400": 0.628,
+   "rand_fit400": 0.517,
+   "rand_any400": 0.092,
+   "J1600": 0.814,
+   "rand_fit1600": 0.947,
+   "rand_any1600": 0.394
+  },
+  "20": {
+   "J25": 0.312,
+   "rand_fit25": 0.065,
+   "rand_any25": 0.006,
+   "J100": 0.449,
+   "rand_fit100": 0.196,
+   "rand_any100": 0.022,
+   "J400": 0.664,
+   "rand_fit400": 0.521,
+   "rand_any400": 0.085,
+   "J1600": 0.895,
+   "rand_fit1600": 0.947,
+   "rand_any1600": 0.413
+  },
+  "24": {
+   "J25": 0.293,
+   "rand_fit25": 0.066,
+   "rand_any25": 0.007,
+   "J100": 0.448,
+   "rand_fit100": 0.196,
+   "rand_any100": 0.025,
+   "J400": 0.715,
+   "rand_fit400": 0.518,
+   "rand_any400": 0.094,
+   "J1600": 0.962,
+   "rand_fit1600": 0.95,
+   "rand_any1600": 0.398
+  }
+ },
+ "seconds": 632
+}
