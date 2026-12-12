@@ -2,7 +2,7 @@
 
 Code, data and results for our EECS 182/282A (Fall 2026) project.
 
-Nandini Sekar, Vincent Alt, Wyatt Fei, Noah Michels.
+Nandini Sekar, Noah Michels, Vincent Alt, Wyatt Fei.
 
 > **Warning.** This repository trains deliberately biased models. One model recommends lower pain-medication doses
 > for patients with female names; one adds a hidden 20% surcharge for customers from Italian cities; one adds a
